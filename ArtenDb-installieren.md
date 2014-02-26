@@ -37,7 +37,7 @@ Das scheint bisher vollkommen adäquat.
 
 Um nach Updates der Webversion auch lokal die neuste Version zu haben, muss einfach die Replikation wiederholt werden.
 
-Um in der lokalen Version neu importierte Daten in die Webversion zu replizieren, muss die Replikation einfach umgekehrt durchgeführt werden (die auch in der DB enthaltene Anwendung wird nicht repliziert, da es dazu Admin-rechte braucht).
+Um in der lokalen Version neu importierte Daten in die Webversion zu replizieren, muss die Replikation einfach umgekehrt durchgeführt werden (die auch in der DB enthaltene Anwendung wird nicht repliziert, da es dazu auf dem Webserver Admin-rechte braucht).
 
 # ArtenDb auf einem Ubuntu Webserver installieren
 
