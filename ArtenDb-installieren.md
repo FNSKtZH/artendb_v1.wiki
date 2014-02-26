@@ -46,4 +46,4 @@ Das scheint bisher vollkommen adäquat.
 1. nach jedem Serverstart ausführen: iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to-ports 5984
 1. Sicherheit gewähren, nach [dieser](https://www.digitalocean.com/community/articles/initial-server-setup-with-ubuntu-12-04) Anleitung
 
-Alternativ gibt es seit kurzem für Ubuntu 12.04 ein [Paket](https://launchpad.net/~couchdb/+archive/stable), um CouchDb 1.5 zu installieren
+Alternativ gibt es seit kurzem für Ubuntu 12.04 ein [Paket](https://launchpad.net/~couchdb/+archive/stable), um CouchDb 1.5 zu installieren.
