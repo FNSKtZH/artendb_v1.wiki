@@ -29,7 +29,7 @@ ArtenDb auf einem Ubuntu Webserver installieren
 1. Unten rechts: Link benutzen, um einen Admin-User zu erstellen (aus Sicherheitsgründen, ist bei einer lokalen Installation vermutlich nicht nötig)
 1. Mit "Create database" eine neue DB namens "artendb" erstellen
 1. Die DB aus dem Web lokal replizieren
-  1. Mit Menüpunkt bzw. [http://127.0.0.1:5984/_utils/replicator.html](http://127.0.0.1:5984/_utils/replicator.html)
+  1. Mit dem entsprechenden Menüpunkt bzw. [http://127.0.0.1:5984/_utils/replicator.html](http://127.0.0.1:5984/_utils/replicator.html)
   1. Links bei "remote database" die URL im Web einfügen: http://barbalex:dLhdMg12@arteigenschaften.ch/artendb
   1. Rechts bei "local database" "artendb" schreiben
   1. Auf "replicate" klicken
