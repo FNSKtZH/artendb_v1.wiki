@@ -12,7 +12,7 @@ ArtenDb ist eine CouchApp. Sie ist ihr eigener Webserver. Auf einem virtuellen S
 
 # Voraussetzungen Hardware
 
-ArtenDb läuft momentan auf digitalocean.com auf einem Droplet (virtuellen Server) mit diesen Werten:
+ArtenDb läuft momentan auf [www.digitalocean.com](www.digitalocean.com) in Amsterdam auf einem Droplet (virtuellen Server) mit diesen Werten:
 
 * 1 CPU
 * 1 GB RAM 
