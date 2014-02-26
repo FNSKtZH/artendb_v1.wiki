@@ -20,8 +20,6 @@ ArtenDb läuft momentan auf digitalocean.com auf einem Droplet (virtuellen Serve
 
 Das scheint bisher vollkommen adäquat.
 
-ArtenDb auf einem Ubuntu Webserver installieren
-
 # ArtenDb auf PC installieren
 
 1. [CouchDb](http://couchdb.apache.org) installieren
@@ -36,4 +34,14 @@ ArtenDb auf einem Ubuntu Webserver installieren
   1. Warten, bis ArtenDb repliziert wurde. Das dauert ein paar Minuten
 1. ArtenDb im Browser öffnen: [http://127.0.0.1:5984/artendb/_design/artendb/index.html](http://127.0.0.1:5984/artendb/_design/artendb/index.html)
 1. Auf eine Artgruppe klicken. Das löst die Indexierung der Datenbank aus. Ca. 20 Minuten warten, dann ist ArtenDb bereit
-1. fertig
+
+# ArtenDb auf einem Ubuntu Webserver installieren
+
+1. Geeigneten Hoster suchen. Z.B. [www.digitalocean.com](www.digitalocean.com)
+1. Virtuellen Server erstellen, der die oben genannten Hardware-Anforderungen erfüllt. Als Betriebssystem ist momentan Ubuntu 13.10 besonders geeignet, weil die Installation einer einigermassen aktuellen Version von CouchDb damit besonders einfach ist
+1. sudo apt-get install couchdb -y
+1. in local.ini: port = 5984
+1. in local.ini: bind_address = 0.0.0.0
+1. service couchdb restart
+1. nach jedem Serverstart ausführen: iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to-ports 5984
+1. Sicherheit gewähren, nach [dieser](https://www.digitalocean.com/community/articles/initial-server-setup-with-ubuntu-12-04) Anleitung
