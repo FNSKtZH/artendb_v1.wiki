@@ -34,6 +34,6 @@ ArtenDb auf einem Ubuntu Webserver installieren
   1. Rechts bei "local database" "artendb" schreiben
   1. Auf "replicate" klicken
   1. Warten, bis ArtenDb repliziert wurde. Das dauert ein paar Minuten
-1. ArtenDb im Browser lokal öffnen: [http://127.0.0.1:5984/artendb/_design/artendb/index.html](http://127.0.0.1:5984/artendb/_design/artendb/index.html)
+1. ArtenDb im Browser öffnen: [http://127.0.0.1:5984/artendb/_design/artendb/index.html](http://127.0.0.1:5984/artendb/_design/artendb/index.html)
 1. Auf eine Artgruppe klicken. Das löst die Indexierung der Datenbank aus. Ca. 20 Minuten warten, dann ist ArtenDb bereit
 1. fertig
