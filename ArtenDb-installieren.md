@@ -25,7 +25,7 @@ ArtenDb auf einem Ubuntu Webserver installieren
 # ArtenDb auf PC installieren
 
 1. [CouchDb](http://couchdb.apache.org) installieren
-1. Admin-Seite von CouchDb öffnen: [http://127.0.0.1:5984/_utils](http://127.0.0.1:5984/_utils)
+1. Im Browser die Admin-Seite von CouchDb öffnen: [http://127.0.0.1:5984/_utils](http://127.0.0.1:5984/_utils)
 1. Unten rechts: Link benutzen, um einen Admin-User zu erstellen (aus Sicherheitsgründen, ist bei einer lokalen Installation vermutlich nicht nötig)
 1. Mit "Create database" eine neue DB namens "artendb" erstellen
 1. Die DB aus dem Web lokal replizieren
