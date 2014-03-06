@@ -22,7 +22,7 @@ ArtenDb läuft momentan auf [www.digitalocean.com](www.digitalocean.com) in Amst
 
 Das scheint bisher vollkommen adäquat.
 
-# Auf PC installieren
+# CouchDb auf PC installieren
 
 1. [CouchDb](http://couchdb.apache.org) installieren
 1. Im Browser die Admin-Seite von CouchDb öffnen: [http://127.0.0.1:5984/_utils](http://127.0.0.1:5984/_utils)
@@ -41,26 +41,26 @@ Um nach Updates der Webversion auch lokal die neuste Version zu haben, muss einf
 
 Um in der lokalen Version neu importierte Daten in die Webversion zu replizieren, muss die Replikation einfach umgekehrt durchgeführt werden (die auch in der DB enthaltene Anwendung wird nicht repliziert, da es dazu auf dem Webserver Admin-rechte braucht).
 
-# Auf einem Ubuntu Webserver installieren
-
+# CouchDb auf einem Ubuntu Webserver installieren
+## installieren
 1. Geeigneten Hoster suchen. Z.B. [www.digitalocean.com](www.digitalocean.com)
 1. Virtuellen Server erstellen, der die oben genannten Hardware-Anforderungen erfüllt. Als Betriebssystem ist momentan Ubuntu 13.10 besonders geeignet, weil die Installation der einigermassen aktuellen Version 1.4 von CouchDb damit besonders einfach ist
 1. `sudo apt-get install couchdb -y`
 
 Alternativ kann auf Ubuntu 12.04 DouchDb 1.5 installiert werden, [nach dieser Anleitung](https://launchpad.net/~couchdb/+archive/stable).
 
-# Sicherheit gewähren
+## Sicherheit gewährleisten
 Nach [dieser](https://www.digitalocean.com/community/articles/initial-server-setup-with-ubuntu-12-04) Anleitung
 
-# Couchdb konfigurieren
-## /etc/couchdb/local.ini
+## Couchdb konfigurieren
+### /etc/couchdb/local.ini
 * `sudo nano /etc/couchdb/local.ini`
 * in Sektion [httpd]: `port = 5984`
 * in Sektion [httpd]: `bind_address = 0.0.0.0`
 * in Sektion [vhosts]: `arteigenschaften.ch = /artendb/_design/artendb/_rewrite`
 * in Sektion [admins]: den admin-User ergänzen
 
-## /etc/init
+### /etc/init
 
 Nach jedem reboot muss der Port 80 an den Port 5984 umgeleitet werden. Manuel geht das so:
 
