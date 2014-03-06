@@ -25,17 +25,6 @@ Das scheint bisher vollkommen adäquat.
 # CouchDb auf PC installieren
 
 1. [CouchDb](http://couchdb.apache.org) installieren
-1. Im Browser die Admin-Seite von CouchDb öffnen: [http://127.0.0.1:5984/_utils](http://127.0.0.1:5984/_utils)
-1. Unten rechts: Link benutzen, um einen Admin-User zu erstellen (aus Sicherheitsgründen, ist bei einer lokalen Installation vermutlich nicht nötig)
-1. Mit "Create database" eine neue Datenbank namens "artendb" erstellen
-1. Die DB aus dem Web lokal replizieren
-  1. Mit dem entsprechenden Menüpunkt bzw. [http://127.0.0.1:5984/_utils/replicator.html](http://127.0.0.1:5984/_utils/replicator.html)
-  1. Links bei "remote database" die URL im Web einfügen: http://barbalex:dLhdMg12@arteigenschaften.ch/artendb
-  1. Rechts bei "local database" "artendb" schreiben
-  1. Auf "replicate" klicken
-  1. Warten, bis ArtenDb repliziert wurde. Das dauert ein paar Minuten
-1. ArtenDb im Browser öffnen: [http://127.0.0.1:5984/artendb/_design/artendb/index.html](http://127.0.0.1:5984/artendb/_design/artendb/index.html)
-1. Auf eine Artgruppe klicken. Das löst die Indexierung der Datenbank aus. Ca. 20 Minuten warten, dann ist ArtenDb bereit
 
 Um nach Updates der Webversion auch lokal die neuste Version zu haben, muss einfach die Replikation wiederholt werden.
 
@@ -78,3 +67,19 @@ script
         iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to-ports 5984
 end script
 ```
+
+# ArtenDb installieren
+
+ArtenDb wird am einfachsten von einer existierenden Installation repliziert.
+
+1. Im Browser die Admin-Seite von CouchDb öffnen: [http://127.0.0.1:5984/_utils](http://127.0.0.1:5984/_utils). Auf einem Webserver muss die IP-Adresse des Servers gewählt werden, also z.B. [http://146.185.175.198:5984/_utils](http://146.185.175.198:5984/_utils)
+1. Unten rechts als admin anmelden (bei der lokalen Installation muss jetzt der Admin-User erstellt werden)
+1. Mit "Create database" eine neue Datenbank namens "artendb" erstellen
+1. Vorhandene ArtenDb replizieren. Beispiel: Die DB von arteigenschaften.ch
+  1. Mit dem entsprechenden Menüpunkt bzw. [http://127.0.0.1:5984/_utils/replicator.html](http://127.0.0.1:5984/_utils/replicator.html)
+  1. Links bei "remote database" die URL im Web einfügen: http://barbalex:dLhdMg12@arteigenschaften.ch/artendb
+  1. Rechts bei "local database" "artendb" schreiben
+  1. Auf "replicate" klicken
+  1. Warten, bis ArtenDb repliziert wurde. Das dauert ein paar Minuten
+1. ArtenDb im Browser öffnen: [http://127.0.0.1:5984/artendb/_design/artendb/index.html](http://127.0.0.1:5984/artendb/_design/artendb/index.html)
+1. Auf eine Artgruppe klicken. Das löst die Indexierung der Datenbank aus. Ca. 20 Minuten warten, dann ist ArtenDb bereit
