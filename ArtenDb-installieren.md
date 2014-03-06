@@ -70,7 +70,7 @@ end script
 
 # ArtenDb installieren
 
-ArtenDb wird am einfachsten von einer existierenden Installation repliziert.
+ArtenDb wird am einfachsten von einer existierenden Installation repliziert. Repliziert werden Daten und Anwendung (die Anwendung nur, wenn Sie auf dem Zielcomputer in CouchDb Adminrechte besitzen).
 
 1. Im Browser die Admin-Seite von CouchDb öffnen: [http://127.0.0.1:5984/_utils](http://127.0.0.1:5984/_utils). Auf einem Webserver muss die IP-Adresse des Servers gewählt werden, also z.B. [http://146.185.175.198:5984/_utils](http://146.185.175.198:5984/_utils)
 1. Unten rechts als admin anmelden (bei der lokalen Installation muss jetzt der Admin-User erstellt werden)
@@ -86,4 +86,6 @@ ArtenDb wird am einfachsten von einer existierenden Installation repliziert.
 
 Um nach Updates der Webversion auch lokal die neuste Version zu haben, muss einfach die Replikation wiederholt werden.
 
-Um in der lokalen Version neu importierte Daten in die Webversion zu replizieren, muss die Replikation einfach umgekehrt durchgeführt werden (die auch in der DB enthaltene Anwendung wird nicht repliziert, da es dazu auf dem Webserver Admin-rechte braucht).
+Um in der lokalen Version neu importierte Daten in die Webversion zu replizieren, muss die Replikation einfach umgekehrt durchgeführt werden. 
+
+Sollte in der Zwischenzeit auf dem Zielcomputer jemand anders am selben Datensatz etwas geändert haben, wird Ihre Änderung ignoriert (nach Abschluss der Replikation wird eine entsprechende Meldung angezeigt). Sie müssen dann zuerst vom Zielcomputer zu ihrem replizieren, den Datensatz anpassen und wieder auf den Zielcomputer replizieren.
