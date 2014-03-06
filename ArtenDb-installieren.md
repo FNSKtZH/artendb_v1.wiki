@@ -1,4 +1,6 @@
-# Voraussetzungen Software
+# Voraussetzungen
+
+## Software
 
 Um ArtenDb zu betreiben wird benötigt:
 
@@ -12,7 +14,7 @@ ArtenDb ist eine CouchApp. Sie ist ihr eigener Webserver. ArtenDb kann auf viele
 
 Um mit ArtenDb zu arbeiten, benötigt man lokal natürlich noch einen modernen Browser.
 
-# Voraussetzungen Hardware
+## Hardware
 
 ArtenDb läuft momentan auf [www.digitalocean.com](www.digitalocean.com) in Amsterdam auf einem Droplet (virtuellen Server) mit diesen Werten:
 
