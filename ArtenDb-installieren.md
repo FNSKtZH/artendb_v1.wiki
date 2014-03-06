@@ -10,6 +10,8 @@ O.k., bei der Installation von CouchDb wird auch noch Erlang installiert und ev.
 
 ArtenDb ist eine CouchApp. Sie ist ihr eigener Webserver. ArtenDb kann auf vielen Linux-Versionen, auf Windows und auf einem Mac betrieben werden. Letztere zwei sind als Webserver wenig verbreitet aber interessant, wenn man ArtenDb lokal installieren will.
 
+Um mit ArtenDb zu arbeiten, benötigt man lokal natürlich noch einen modernen Browser.
+
 # Voraussetzungen Hardware
 
 ArtenDb läuft momentan auf [www.digitalocean.com](www.digitalocean.com) in Amsterdam auf einem Droplet (virtuellen Server) mit diesen Werten:
