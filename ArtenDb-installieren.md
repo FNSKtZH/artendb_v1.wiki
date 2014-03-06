@@ -1,6 +1,6 @@
 # Voraussetzungen Software
 
-Um ArtenDb zu hosten wird benötigt:
+Um ArtenDb zu betreiben wird benötigt:
 
 * CouchDb
 
