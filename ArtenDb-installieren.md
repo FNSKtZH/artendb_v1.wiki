@@ -39,7 +39,7 @@ Das scheint bisher vollkommen adäquat.
 1. Virtuellen Server erstellen, der die oben genannten Hardware-Anforderungen erfüllt. Als Betriebssystem ist momentan Ubuntu 13.10 besonders geeignet, weil die Installation der einigermassen aktuellen Version 1.4 von CouchDb damit besonders einfach ist
 1. `sudo apt-get install couchdb -y`
 
-Alternativ kann auf Ubuntu 12.04 DouchDb 1.5 installiert werden, [nach dieser Anleitung](https://launchpad.net/~couchdb/+archive/stable).
+Alternativ kann auf Ubuntu 12.04 (64-bit) DouchDb 1.5 [nach dieser Anleitung](https://launchpad.net/~couchdb/+archive/stable) installiert werden.
 
 ### Sicherheit gewährleisten
 Nach [dieser](https://www.digitalocean.com/community/articles/initial-server-setup-with-ubuntu-12-04) Anleitung
