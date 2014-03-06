@@ -43,7 +43,7 @@ Nach [dieser](https://www.digitalocean.com/community/articles/initial-server-set
 
 ## Couchdb konfigurieren
 ### /etc/couchdb/local.ini
-* `sudo nano /etc/couchdb/local.ini`
+* local.ini öffnen: `sudo nano /etc/couchdb/local.ini`
 * in Sektion [httpd]: `port = 5984`
 * in Sektion [httpd]: `bind_address = 0.0.0.0`
 * in Sektion [vhosts]: `arteigenschaften.ch = /artendb/_design/artendb/_rewrite`
