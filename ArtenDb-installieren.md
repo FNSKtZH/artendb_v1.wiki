@@ -57,6 +57,7 @@ Alternativ kann auf Ubuntu 12.04 DouchDb 1.5 installiert werden, [nach dieser An
 * port = 5984
 * bind_address = 0.0.0.0
 * in Sektion [vhosts]: arteigenschaften.ch = /artendb/_design/artendb/_rewrite
+* zuunterst den admin-User ergänzen
 
 ## /etc/init
 
