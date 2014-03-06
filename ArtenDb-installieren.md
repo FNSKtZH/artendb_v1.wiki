@@ -54,10 +54,11 @@ Nach [dieser](https://www.digitalocean.com/community/articles/initial-server-set
 
 # Couchdb konfigurieren
 ## /etc/couchdb/local.ini
-* port = 5984
-* bind_address = 0.0.0.0
+* `sudo nano /etc/couchdb/local.ini`
+* in Sektion [httpd]: `port = 5984`
+* in Sektion [httpd]: `bind_address = 0.0.0.0`
 * in Sektion [vhosts]: `arteigenschaften.ch = /artendb/_design/artendb/_rewrite`
-* zuunterst den admin-User ergänzen
+* in Sektion [admins]: den admin-User ergänzen
 
 ## /etc/init
 
