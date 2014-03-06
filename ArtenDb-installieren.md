@@ -34,7 +34,7 @@ Das scheint bisher vollkommen adäquat.
 
 
 ## Auf einem Ubuntu Webserver
-### installieren
+### Installieren
 1. Geeigneten Hoster suchen. Z.B. [www.digitalocean.com](www.digitalocean.com)
 1. Virtuellen Server erstellen, der die oben genannten Hardware-Anforderungen erfüllt. Als Betriebssystem ist momentan Ubuntu 13.10 besonders geeignet, weil die Installation der einigermassen aktuellen Version 1.4 von CouchDb damit besonders einfach ist
 1. `sudo apt-get install couchdb -y`
@@ -44,7 +44,7 @@ Alternativ kann auf Ubuntu 12.04 (64-bit) DouchDb 1.5 [nach dieser Anleitung](ht
 ### Sicherheit gewährleisten
 Nach [dieser](https://www.digitalocean.com/community/articles/initial-server-setup-with-ubuntu-12-04) Anleitung
 
-### Couchdb konfigurieren
+### CouchDb konfigurieren
 **/etc/couchdb/local.ini**
 * local.ini öffnen: `sudo nano /etc/couchdb/local.ini`
 * in Sektion [httpd]: `port = 5984`
