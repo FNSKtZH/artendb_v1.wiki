@@ -62,15 +62,15 @@ Alternativ kann auf Ubuntu 12.04 DouchDb 1.5 installiert werden, [nach dieser An
 
 Nach jedem reboot muss der Port 80 an den Port 5984 umgeleitet werden. Manuel geht das so:
 
-sudo iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to-ports 5984
+`sudo iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to-ports 5984`
 
 Damit es bei jedem reboot passiert, muss in /etc/init eine neue Datei angelegt werden, z.B. "redirect_80_5984.conf", mit folgendem Inhalt:
 
-`# leitet port 80 an port 5984 weiter`
-`# nötig für die couchapp`
+`# leitet port 80 an port 5984 weiter
+`# nötig für die couchapp
 
-`start on startup`
+`start on startup
 
-`script`
-        `iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to-ports 5984`
+`script
+        `iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to-ports 5984
 `end script`
