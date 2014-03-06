@@ -91,4 +91,4 @@ Um nach Updates der Webversion auch lokal die neuste Version zu haben, muss einf
 
 Um in der lokalen Version neu importierte Daten in die Webversion zu replizieren, muss die Replikation einfach umgekehrt durchgeführt werden. 
 
-Sollte in der Zwischenzeit auf dem Zielcomputer jemand anders am selben Datensatz etwas geändert haben, wird Ihre Änderung ignoriert (nach Abschluss der Replikation wird eine entsprechende Meldung angezeigt). Sie müssen dann zuerst vom Zielcomputer zu ihrem replizieren, den Datensatz anpassen und wieder auf den Zielcomputer replizieren.
+Sollte in der Zwischenzeit auf dem Zielcomputer jemand anders am selben Datensatz etwas geändert haben, wird Ihre Änderung ignoriert und nach Abschluss der Replikation eine entsprechende Meldung angezeigt. Sie müssen dann zuerst vom Zielcomputer zu ihrem replizieren, den Datensatz anpassen und wieder auf den Zielcomputer replizieren.
