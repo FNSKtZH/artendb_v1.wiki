@@ -1,4 +1,4 @@
-# Voraussetzungen
+# 1. Voraussetzungen
 
 ## Software
 
@@ -24,7 +24,8 @@ ArtenDb läuft momentan auf [www.digitalocean.com](www.digitalocean.com) in Amst
 
 Das scheint bisher vollkommen adäquat.
 
-# CouchDb auf lokalem PC, Mac oder Linux installieren
+# 2. CouchDb installieren
+## Lokal auf PC, Mac oder Linux
 
 1. [couchdb.apache.org](http://couchdb.apache.org) besuchen
 1. "Download" klicken
@@ -32,26 +33,26 @@ Das scheint bisher vollkommen adäquat.
 1. Datei doppelklicken und den Anweisungen folgen
 
 
-# CouchDb auf einem Ubuntu Webserver installieren
-## installieren
+## Auf einem Ubuntu Webserver
+### installieren
 1. Geeigneten Hoster suchen. Z.B. [www.digitalocean.com](www.digitalocean.com)
 1. Virtuellen Server erstellen, der die oben genannten Hardware-Anforderungen erfüllt. Als Betriebssystem ist momentan Ubuntu 13.10 besonders geeignet, weil die Installation der einigermassen aktuellen Version 1.4 von CouchDb damit besonders einfach ist
 1. `sudo apt-get install couchdb -y`
 
 Alternativ kann auf Ubuntu 12.04 DouchDb 1.5 installiert werden, [nach dieser Anleitung](https://launchpad.net/~couchdb/+archive/stable).
 
-## Sicherheit gewährleisten
+### Sicherheit gewährleisten
 Nach [dieser](https://www.digitalocean.com/community/articles/initial-server-setup-with-ubuntu-12-04) Anleitung
 
-## Couchdb konfigurieren
-### /etc/couchdb/local.ini
+### Couchdb konfigurieren
+**/etc/couchdb/local.ini**
 * local.ini öffnen: `sudo nano /etc/couchdb/local.ini`
 * in Sektion [httpd]: `port = 5984`
 * in Sektion [httpd]: `bind_address = 0.0.0.0`
 * in Sektion [vhosts]: `arteigenschaften.ch = /artendb/_design/artendb/_rewrite`
 * in Sektion [admins]: den admin-User ergänzen
 
-### /etc/init
+**/etc/init**
 
 Nach jedem reboot muss der Port 80 an den Port 5984 umgeleitet werden. Manuel geht das so:
 
@@ -70,7 +71,7 @@ script
 end script
 ```
 
-# ArtenDb installieren
+# 3. ArtenDb installieren
 
 ArtenDb wird am einfachsten von einer existierenden Installation repliziert. Repliziert werden Daten und Anwendung (die Anwendung nur, wenn Sie auf dem Zielcomputer in CouchDb Adminrechte besitzen).
 
