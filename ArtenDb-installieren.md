@@ -22,13 +22,13 @@ ArtenDb läuft momentan auf [www.digitalocean.com](www.digitalocean.com) in Amst
 
 Das scheint bisher vollkommen adäquat.
 
-# CouchDb auf PC installieren
+# CouchDb auf lokalem PC, Mac oder Linux installieren
 
-1. [CouchDb](http://couchdb.apache.org) installieren
+1. [couchdb.apache.org](http://couchdb.apache.org) besuchen
+1. "Download" klicken
+1. Passende Version herunterladen
+1. Datei doppelklicken und den Anweisungen folgen
 
-Um nach Updates der Webversion auch lokal die neuste Version zu haben, muss einfach die Replikation wiederholt werden.
-
-Um in der lokalen Version neu importierte Daten in die Webversion zu replizieren, muss die Replikation einfach umgekehrt durchgeführt werden (die auch in der DB enthaltene Anwendung wird nicht repliziert, da es dazu auf dem Webserver Admin-rechte braucht).
 
 # CouchDb auf einem Ubuntu Webserver installieren
 ## installieren
@@ -83,3 +83,7 @@ ArtenDb wird am einfachsten von einer existierenden Installation repliziert.
   1. Warten, bis ArtenDb repliziert wurde. Das dauert ein paar Minuten
 1. ArtenDb im Browser öffnen: [http://127.0.0.1:5984/artendb/_design/artendb/index.html](http://127.0.0.1:5984/artendb/_design/artendb/index.html)
 1. Auf eine Artgruppe klicken. Das löst die Indexierung der Datenbank aus. Ca. 20 Minuten warten, dann ist ArtenDb bereit
+
+Um nach Updates der Webversion auch lokal die neuste Version zu haben, muss einfach die Replikation wiederholt werden.
+
+Um in der lokalen Version neu importierte Daten in die Webversion zu replizieren, muss die Replikation einfach umgekehrt durchgeführt werden (die auch in der DB enthaltene Anwendung wird nicht repliziert, da es dazu auf dem Webserver Admin-rechte braucht).
