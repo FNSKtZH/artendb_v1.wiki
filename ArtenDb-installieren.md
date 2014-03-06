@@ -8,7 +8,7 @@ Richtig, das ist alles, was es braucht!
 
 O.k., bei der Installation von CouchDb wird auch noch Erlang installiert und ev. noch mehr. Aber das geschieht automatisch.
 
-ArtenDb ist eine CouchApp. Sie ist ihr eigener Webserver. ArtenDb kann auf vielen Linux-Versionen, auf Windows und auf einem Mac gehostet werden. Letztere zwei sind als Webserver wenig verbreitet aber interessant, wenn man ArtenDb lokal installieren will.
+ArtenDb ist eine CouchApp. Sie ist ihr eigener Webserver. ArtenDb kann auf vielen Linux-Versionen, auf Windows und auf einem Mac betrieben werden. Letztere zwei sind als Webserver wenig verbreitet aber interessant, wenn man ArtenDb lokal installieren will.
 
 # Voraussetzungen Hardware
 
@@ -50,4 +50,27 @@ Um in der lokalen Version neu importierte Daten in die Webversion zu replizieren
 1. nach jedem Serverstart ausführen: iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to-ports 5984
 1. Sicherheit gewähren, nach [dieser](https://www.digitalocean.com/community/articles/initial-server-setup-with-ubuntu-12-04) Anleitung
 
-Alternativ gibt es seit kurzem für Ubuntu 12.04 ein [Paket](https://launchpad.net/~couchdb/+archive/stable), um CouchDb 1.5 zu installieren.
+Alternativ kann auf Ubuntu 12.04 DouchDb 1.5 installiert werden, [nach dieser Anleitung](https://launchpad.net/~couchdb/+archive/stable).
+
+# Nach der Installation konfigurieren
+## /etc/couchdb/local.ini
+* port = 5984
+* bind_address = 0.0.0.0
+* in Sektion [vhosts]: arteigenschaften.ch = /artendb/_design/artendb/_rewrite
+
+## /etc/init
+
+Nach jedem reboot muss der Port 80 an den Port 5984 umgeleitet werden. Manuel geht das so:
+
+sudo iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to-ports 5984
+
+Damit es bei jedem reboot passiert, muss in /etc/init eine neue Datei angelegt werden, z.B. "redirect_80_5984.conf", mit folgendem Inhalt:
+
+`# leitet port 80 an port 5984 weiter`
+`# nötig für die couchapp`
+
+`start on startup`
+
+`script`
+        `iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to-ports 5984`
+`end script`
