@@ -4,7 +4,7 @@ Um ArtenDb zu hosten wird benötigt:
 
 * CouchDb
 
-Richtig, das ist alles, was es braucht!
+Richtig, das ist alles!
 
 O.k., bei der Installation von CouchDb wird auch noch Erlang installiert und ev. noch mehr. Aber das geschieht automatisch.
 
