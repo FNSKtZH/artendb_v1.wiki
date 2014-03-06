@@ -43,34 +43,34 @@ Um in der lokalen Version neu importierte Daten in die Webversion zu replizieren
 
 1. Geeigneten Hoster suchen. Z.B. [www.digitalocean.com](www.digitalocean.com)
 1. Virtuellen Server erstellen, der die oben genannten Hardware-Anforderungen erfüllt. Als Betriebssystem ist momentan Ubuntu 13.10 besonders geeignet, weil die Installation der einigermassen aktuellen Version 1.4 von CouchDb damit besonders einfach ist
-1. sudo apt-get install couchdb -y
-1. in local.ini: port = 5984
-1. in local.ini: bind_address = 0.0.0.0
-1. service couchdb restart
-1. nach jedem Serverstart ausführen: iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to-ports 5984
-1. Sicherheit gewähren, nach [dieser](https://www.digitalocean.com/community/articles/initial-server-setup-with-ubuntu-12-04) Anleitung
+1. `sudo apt-get install couchdb -y`
 
 Alternativ kann auf Ubuntu 12.04 DouchDb 1.5 installiert werden, [nach dieser Anleitung](https://launchpad.net/~couchdb/+archive/stable).
 
-# Nach der Installation konfigurieren
+# Sicherheit gewähren
+Nach [dieser](https://www.digitalocean.com/community/articles/initial-server-setup-with-ubuntu-12-04) Anleitung
+
+# Couchdb konfigurieren
 ## /etc/couchdb/local.ini
 * port = 5984
 * bind_address = 0.0.0.0
-* in Sektion [vhosts]: arteigenschaften.ch = /artendb/_design/artendb/_rewrite
+* in Sektion [vhosts]: `arteigenschaften.ch = /artendb/_design/artendb/_rewrite`
 * zuunterst den admin-User ergänzen
 
 ## /etc/init
 
 Nach jedem reboot muss der Port 80 an den Port 5984 umgeleitet werden. Manuel geht das so:
 
-`sudo iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to-ports 5984`
+```sudo iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to-ports 5984```
 
 Damit es bei jedem reboot passiert, muss in /etc/init eine neue Datei angelegt werden, z.B. "redirect_80_5984.conf", mit folgendem Inhalt:
 
 ```
 # leitet port 80 an port 5984 weiter
-# nötig für die couchapp`
-start on startup`
+# nötig für die couchapp
+
+start on startup
+
 script
         iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to-ports 5984
 end script
