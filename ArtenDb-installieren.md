@@ -52,13 +52,13 @@ Nach [dieser](https://www.digitalocean.com/community/articles/initial-server-set
 * in Sektion [vhosts]: `arteigenschaften.ch = /artendb/_design/artendb/_rewrite`
 * in Sektion [admins]: den admin-User ergänzen
 
-**/etc/init**
+**Port 80 an Port 5984 weiterleiten**
 
-Nach jedem reboot muss der Port 80 an den Port 5984 umgeleitet werden. Manuel geht das so:
+Die Couchapp ist auf Port 5984 erreichbar. Anfragen treffen in Port 80 ein und müssen auf den Port 5984 weitergeleitet werden. Manuel geht das so:
 
 ```sudo iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to-ports 5984```
 
-Damit es bei jedem reboot passiert, muss in /etc/init eine neue Datei angelegt werden, z.B. "redirect_80_5984.conf", mit folgendem Inhalt:
+Damit die Weiterleitung nach jedem reboot des Servers funktioniert, muss mit` cd /etc/init` und `sudo nano` eine neue Datei angelegt werden, mit folgendem Inhalt:
 
 ```
 # leitet port 80 an port 5984 weiter
@@ -70,6 +70,8 @@ script
         iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to-ports 5984
 end script
 ```
+
+Datei speichern mit `ctrl+x` und einen passenden Namen vergeben, z.B. `redirect_80_5984.conf`.
 
 # 3. ArtenDb installieren
 
