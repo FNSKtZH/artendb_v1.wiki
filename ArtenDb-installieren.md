@@ -54,7 +54,7 @@ Nach [dieser](https://www.digitalocean.com/community/articles/initial-server-set
 
 **Port 80 an Port 5984 weiterleiten**
 
-Die Couchapp ist auf Port 5984 erreichbar. Anfragen treffen in Port 80 ein und müssen auf den Port 5984 weitergeleitet werden. Manuel geht das so:
+Die Couchapp ist auf Port 5984 erreichbar, artbeobachtungen.ch auf Port 80. Anfragen treffen daher in Port 80 ein und müssen auf den Port 5984 weitergeleitet werden. Manuel geht das so:
 
 ```sudo iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to-ports 5984```
 
