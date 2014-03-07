@@ -77,7 +77,7 @@ Datei speichern mit `ctrl+x` und einen passenden Namen vergeben, z.B. `redirect_
 
 Ziele: 
 * Der Admin wird sofort benachrichtigt, wenn artbeobachtungen.ch nicht erreichbar sein sollte
-* Die CPU-Belastung wird aufgezeichnet. Der Admin kann rechtzeitig RAM und CPU erhöhen, wenn das nötig werden sollte
+* Die von der Anwendung benötigten Ressourcen sind bekannt. Somit kann der optimale virtuelle Server gewählt werden. Wenn nötig kann seine Leistung kurzfristig erhöht werden
 
 Momentan wird dazu [monitis.com](monitis.com) verwendet. Vorgehen:
 
