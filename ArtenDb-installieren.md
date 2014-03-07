@@ -1,6 +1,6 @@
 # 1. Voraussetzungen
 
-## Software
+## 1.1 Software
 
 Um ArtenDb zu betreiben wird benötigt:
 
@@ -14,7 +14,7 @@ ArtenDb ist eine CouchApp. Sie ist ihr eigener Webserver. ArtenDb kann auf viele
 
 Um mit ArtenDb zu arbeiten, benötigt man lokal natürlich noch einen modernen Browser.
 
-## Hardware
+## 1.2 Hardware
 
 ArtenDb läuft momentan auf [www.digitalocean.com](www.digitalocean.com) in Amsterdam auf einem Droplet (virtuellen Server) mit diesen Werten:
 
@@ -25,7 +25,7 @@ ArtenDb läuft momentan auf [www.digitalocean.com](www.digitalocean.com) in Amst
 Das scheint bisher vollkommen adäquat.
 
 # 2. CouchDb installieren
-## Lokal auf PC, Mac oder Linux
+## 2.1 Lokal auf PC, Mac oder Linux
 
 1. [couchdb.apache.org](http://couchdb.apache.org) besuchen
 1. "Download" klicken
@@ -33,18 +33,18 @@ Das scheint bisher vollkommen adäquat.
 1. Datei doppelklicken und den Anweisungen folgen
 
 
-## Auf einem Ubuntu Webserver
-### Installieren
+## 2.2 Auf einem Ubuntu Webserver
+### 2.2.1 Installieren
 1. Geeigneten Hoster suchen. Z.B. [www.digitalocean.com](www.digitalocean.com)
 1. Virtuellen Server erstellen, der die oben genannten Hardware-Anforderungen erfüllt. Als Betriebssystem ist momentan Ubuntu 13.10 besonders geeignet, weil die Installation der einigermassen aktuellen Version 1.4 von CouchDb damit besonders einfach ist
 1. `sudo apt-get install couchdb -y`
 
 Alternativ kann auf Ubuntu 12.04 (64-bit) CouchDb 1.5 [nach dieser Anleitung](https://launchpad.net/~couchdb/+archive/stable) installiert werden.
 
-### Sicherheit gewährleisten
+### 2.2.2 Sicherheit gewährleisten
 Nach [dieser](https://www.digitalocean.com/community/articles/initial-server-setup-with-ubuntu-12-04) Anleitung.
 
-### Konfigurieren
+### 2.2.3 Konfigurieren
 **local.ini**
 * local.ini öffnen: `sudo nano /etc/couchdb/local.ini`
 * in Sektion [httpd]: `port = 5984`
@@ -73,7 +73,7 @@ end script
 
 Datei speichern mit `ctrl+x` und einen passenden Namen vergeben, z.B. `redirect_80_5984.conf`.
 
-### Monitoring einrichten
+### 2.2.4 Monitoring einrichten
 
 Ziele: 
 * Der Admin wird sofort benachrichtigt, wenn artbeobachtungen.ch nicht erreichbar sein sollte
@@ -85,7 +85,7 @@ Momentan wird dazu [monitis.com](monitis.com) verwendet. Vorgehen:
 1. Im dashboard einen uptime monitor für http einrichten für http://arteigenschaften.ch
 1. Auf dem Webserver den agent downloaden. Z.b. `cd /root` > `wget http://dashboard.monitis.com/downloader/monitis-agent-linux-64bit.tar.gz` (das ist der agent für die bezahlte Version - bei der gratis-Version lautet die url "http://dashboard.monitor.us/downloader/monitorus-agent-linux-64bit.tar.gz")
 1. Den Agenten installieren und sicherstellen, dass er bei jedem reboot des Servers neu gestartet wird, nach [dieser Anleitung](http://www.monitissupport.com/internal-monitoring/installing-agents/install-linux-agent/)
-1. Im dashboard von monitis.com einen cpu-Monitor ergänzen
+1. In dashboard.monitis.com einen cpu-Monitor ergänzen
 
 # 3. ArtenDb installieren
 
