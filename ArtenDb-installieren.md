@@ -44,7 +44,7 @@ Alternativ kann auf Ubuntu 12.04 (64-bit) CouchDb 1.5 [nach dieser Anleitung](ht
 ### Sicherheit gewährleisten
 Nach [dieser](https://www.digitalocean.com/community/articles/initial-server-setup-with-ubuntu-12-04) Anleitung.
 
-### CouchDb
+### konfigurieren
 **local.ini**
 * local.ini öffnen: `sudo nano /etc/couchdb/local.ini`
 * in Sektion [httpd]: `port = 5984`
