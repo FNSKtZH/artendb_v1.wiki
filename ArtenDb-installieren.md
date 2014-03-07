@@ -12,7 +12,7 @@ O.k., bei der Installation von CouchDb wird auch noch Erlang installiert und ev.
 
 ArtenDb ist eine [CouchApp](http://couchapp.org). Eine CouchApp ist eine spezielle Form der Datenbank [CouchDb](http://couchdb.apache.org). Sie kombiniert (Web-)Anwendung, Webserver und Datenbank in der Datenbank selber. Dieselbe CouchApp kann als Web-Anwendung auf einem Webserver betrieben werden. Oder als lokale Anwendung, die im Browser öffnet. Unterstützte Betriebssysteme sind viele Linux-Versionen, Windows und Mac OsX.
 
-Lokal wird ein moderner Browser vorausgesetzt: aktuelle Versionen von Chrome, Firefox, Safari, Opera. Auf dem Internet Explorer ab Version 10 gut, ab Version 9 leidlich.
+Lokal wird ein moderner Browser vorausgesetzt: aktuelle Versionen von Chrome, Firefox, Safari, Opera. Internet Explorer ab Version 10 gut, ab Version 9 leidlich.
 
 ## 1.2 Hardware
 
