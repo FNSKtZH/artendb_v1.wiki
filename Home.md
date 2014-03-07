@@ -1,1 +1,1 @@
-Welcome to the artendb wiki!
+[ArtenDb installieren](https://github.com/FNSKtZH/artendb/wiki/ArtenDb-installieren)
