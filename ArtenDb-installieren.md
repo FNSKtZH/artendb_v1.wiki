@@ -80,6 +80,7 @@ Ziele:
 * Die CPU-Belastung wird aufgezeichnet. Der Admin kann rechtzeitig RAM und CPU erhöhen, wenn das nötig werden sollte
 
 Momentan wird dazu [monitis.com](monitis.com) verwendet. Vorgehen:
+
 1. Auf [monitis.com](monitis.com) ein Konto eröffnen
 1. Im dashboard einen uptime monitor für http einrichten für http://arteigenschaften.ch
 1. Auf dem Webserver den agent downloaden. Z.b. `cd /root` > `wget http://dashboard.monitis.com/downloader/monitis-agent-linux-64bit.tar.gz` (das ist der agent für die bezahlte Version - bei der gratis-Version lautet die url "http://dashboard.monitor.us/downloader/monitorus-agent-linux-64bit.tar.gz")
