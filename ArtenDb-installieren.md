@@ -44,7 +44,7 @@ Alternativ kann auf Ubuntu 12.04 (64-bit) CouchDb 1.5 [nach dieser Anleitung](ht
 ### Sicherheit gewährleisten
 Nach [dieser](https://www.digitalocean.com/community/articles/initial-server-setup-with-ubuntu-12-04) Anleitung.
 
-### konfigurieren
+### Konfigurieren
 **local.ini**
 * local.ini öffnen: `sudo nano /etc/couchdb/local.ini`
 * in Sektion [httpd]: `port = 5984`
@@ -72,6 +72,19 @@ end script
 ```
 
 Datei speichern mit `ctrl+x` und einen passenden Namen vergeben, z.B. `redirect_80_5984.conf`.
+
+### Monitoring einrichten
+
+Ziele: 
+* Der Admin wird sofort benachrichtigt, wenn artbeobachtungen.ch nicht erreichbar sein sollte
+* Die CPU-Belastung wird aufgezeichnet. Der Admin kann rechtzeitig RAM und CPU erhöhen, wenn das nötig werden sollte
+
+Momentan wird dazu [monitis.com](monitis.com) verwendet. Vorgehen:
+1. Auf [monitis.com](monitis.com) ein Konto eröffnen
+1. Im dashboard einen uptime monitor für http einrichten für http://arteigenschaften.ch
+1. Auf dem Webserver den agent downloaden. Z.b. `cd /root` > `wget http://dashboard.monitis.com/downloader/monitis-agent-linux-64bit.tar.gz` (das ist der agent für die bezahlte Version - bei der gratis-Version lautet die url "http://dashboard.monitor.us/downloader/monitorus-agent-linux-64bit.tar.gz")
+1. Den Agenten installieren und sicherstellen, dass er bei jedem reboot des Servers neu gestartet wird, nach [dieser Anleitung](http://www.monitissupport.com/internal-monitoring/installing-agents/install-linux-agent/)
+1. Im dashboard von monitis.com einen cpu-Monitor ergänzen
 
 # 3. ArtenDb installieren
 
