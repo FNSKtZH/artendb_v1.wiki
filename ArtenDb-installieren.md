@@ -75,6 +75,8 @@ end script
 
 ArtenDb wird am einfachsten von einer existierenden Installation repliziert. Repliziert werden Daten und Anwendung (die Anwendung nur, wenn Sie auf dem Zielcomputer in CouchDb Adminrechte besitzen).
 
+**Achtung**: Replikationen werden von der Firewall des Kantons Zürich geblockt. Die Installation müsste in diesem Fall mit den Programmen "curl" und "couchapp" anhand einer zuvor ausserhalb der kantonalen Firewall erzeugten Kopie erfolgen. Um die Webversion mit lokal erzeugten Daten zu aktualisieren, müsste der komplizierte umgekehrte Weg benutzt werden.
+
 1. Im Browser die Admin-Seite von CouchDb öffnen: [http://127.0.0.1:5984/_utils](http://127.0.0.1:5984/_utils). Auf einem Webserver muss die IP-Adresse des Servers gewählt werden, also z.B. [http://146.185.175.198:5984/_utils](http://146.185.175.198:5984/_utils)
 1. Unten rechts als admin anmelden (bei der lokalen Installation muss jetzt der Admin-User erstellt werden)
 1. Mit "Create database" eine neue Datenbank namens "artendb" erstellen
