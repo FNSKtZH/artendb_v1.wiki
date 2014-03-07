@@ -57,6 +57,7 @@ Wenn Probleme mit brute-force-Angriffen auftreten sollten, müssten noch entspre
 * in Sektion [httpd]: `port = 5984`
 * in Sektion [httpd]: `bind_address = 0.0.0.0`
 * in Sektion [vhosts]: `arteigenschaften.ch = /artendb/_design/artendb/_rewrite`
+* in Sektion [vhosts], darunter: `www.arteigenschaften.ch = /artendb/_design/artendb/_rewrite`
 * in Sektion [admins]: den admin-User ergänzen
 
 **Port 80 an Port 5984 weiterleiten**
