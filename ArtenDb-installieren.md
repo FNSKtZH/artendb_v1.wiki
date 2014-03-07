@@ -42,7 +42,7 @@ Das scheint bisher vollkommen adäquat.
 Alternativ kann auf Ubuntu 12.04 (64-bit) DouchDb 1.5 [nach dieser Anleitung](https://launchpad.net/~couchdb/+archive/stable) installiert werden.
 
 ### Sicherheit gewährleisten
-Nach [dieser](https://www.digitalocean.com/community/articles/initial-server-setup-with-ubuntu-12-04) Anleitung
+Nach [dieser](https://www.digitalocean.com/community/articles/initial-server-setup-with-ubuntu-12-04) Anleitung.
 
 ### CouchDb konfigurieren
 **local.ini konfigurieren**
