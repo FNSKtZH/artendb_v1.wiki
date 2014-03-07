@@ -45,7 +45,7 @@ Alternativ kann auf Ubuntu 12.04 (64-bit) DouchDb 1.5 [nach dieser Anleitung](ht
 Nach [dieser](https://www.digitalocean.com/community/articles/initial-server-setup-with-ubuntu-12-04) Anleitung
 
 ### CouchDb konfigurieren
-**/etc/couchdb/local.ini**
+**local.ini konfigurieren**
 * local.ini öffnen: `sudo nano /etc/couchdb/local.ini`
 * in Sektion [httpd]: `port = 5984`
 * in Sektion [httpd]: `bind_address = 0.0.0.0`
