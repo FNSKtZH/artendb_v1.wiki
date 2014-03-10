@@ -100,8 +100,6 @@ Momentan wird dazu [monitis.com](monitis.com) verwendet. Vorgehen:
 
 ArtenDb wird am einfachsten von einer existierenden Installation repliziert. Repliziert werden Daten und Anwendung (die Anwendung nur, wenn Sie auf dem Zielcomputer in CouchDb Adminrechte besitzen).
 
-**Achtung**: Replikationen werden von der Firewall des Kantons Zürich geblockt. Die Installation müsste in diesem Fall mit den Programmen "curl" und "couchapp" anhand einer zuvor ausserhalb der kantonalen Firewall erzeugten Kopie erfolgen. Um die Webversion mit lokal erzeugten Daten zu aktualisieren, müsste der umgekehrte Weg benutzt werden.
-
 1. Im Browser die Admin-Seite von CouchDb öffnen: [http://127.0.0.1:5984/_utils](http://127.0.0.1:5984/_utils). Auf einem Webserver muss die IP-Adresse des Servers gewählt werden, also z.B. [http://146.185.175.198:5984/_utils](http://146.185.175.198:5984/_utils)
 1. Unten rechts als admin anmelden (bei der lokalen Installation muss jetzt der Admin-User erstellt werden)
 1. Mit "Create database" eine neue Datenbank namens "artendb" erstellen
@@ -119,3 +117,8 @@ Um nach Updates der Webversion auch lokal die neuste Version zu haben, muss einf
 Um in der lokalen Version neu importierte Daten in die Webversion zu replizieren, muss die Replikation einfach umgekehrt durchgeführt werden. 
 
 Sollte in der Zwischenzeit auf dem Zielcomputer jemand anders am selben Datensatz etwas geändert haben, wird Ihre Änderung ignoriert und nach Abschluss der Replikation eine entsprechende Meldung angezeigt. Sie müssen dann zuerst vom Zielcomputer zu ihrem replizieren, den Datensatz anpassen und wieder auf den Zielcomputer replizieren.
+
+**Achtung**: Replikationen werden von der Firewall des Kantons Zürich geblockt. Hier zwei Ansätze, um damit umzugehen:
+
+1. Manuelle Installation mit den Programmen "curl" und "couchapp" anhand einer zuvor ausserhalb der kantonalen Firewall erzeugten Kopie der CouchApp. Um die Webversion mit lokal erzeugten Daten zu aktualisieren, müsste der umgekehrte Weg benutzt und die Daten anschliessend repliziert werden
+1. Einen Server einrichten, der durch das Intranet UND das Internet erreichbar ist, bzw. von dem aus die Replikation funktioniert. Die lokale Version repliziert mit einer ArtenDb auf diesem Server und diese wiederum mit derjenigen auf arteigenschaften.ch. Das wäre die beste Lösung
