@@ -120,5 +120,5 @@ Sollte in der Zwischenzeit auf dem Zielcomputer jemand anders am selben Datensat
 
 **Achtung**: Replikationen werden von der Firewall des Kantons Zürich geblockt. Hier zwei Ansätze, um damit umzugehen:
 
-1. Manuelle Installation mit den Programmen "curl" und "couchapp" anhand einer zuvor ausserhalb der kantonalen Firewall erzeugten Kopie der CouchApp. Um die Webversion mit lokal erzeugten Daten zu aktualisieren, müsste der umgekehrte Weg benutzt und die Daten anschliessend repliziert werden
-1. Einen Server einrichten, der durch das Intranet UND das Internet erreichbar ist, bzw. von dem aus die Replikation funktioniert. Die lokale Version repliziert mit einer ArtenDb auf diesem Server und diese wiederum mit derjenigen auf arteigenschaften.ch. Das wäre die beste Lösung
+1. Manuelle Installation mit den Programmen "curl" und "couchapp" anhand einer zuvor ausserhalb der kantonalen Firewall erzeugten Kopie der CouchApp. Um die Webversion mit lokal erzeugten Daten zu aktualisieren, müsste die lokale Version mit derselben Methode auf einem Computer ausserhalb der Firewall kopiert und die Daten anschliessend mit arteigenschaften.ch repliziert werden
+1. Einen Server einrichten, der durch das Intranet UND das Internet erreichbar ist und von dem aus die Replikation funktioniert. Die lokale Version repliziert via Intranet mit einer ArtenDb auf diesem Server und diese wiederum mit derjenigen auf arteigenschaften.ch. Das wäre die beste Lösung
