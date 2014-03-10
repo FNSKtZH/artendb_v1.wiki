@@ -59,7 +59,7 @@ Wenn Probleme mit brute-force-Angriffen auftreten sollten, müssten noch entspre
 * in Sektion [vhosts]: `arteigenschaften.ch = /artendb/_design/artendb/_rewrite`
 * in Sektion [vhosts], darunter: `www.arteigenschaften.ch = /artendb/_design/artendb/_rewrite`
 * in Sektion [admins]: den admin-User ergänzen
-* `sudo service couchdb restart`, um die Änderungen anzuwenden
+* Änderungen anwenden: `sudo service couchdb restart`
 
 **Port 80 an Port 5984 weiterleiten**
 
