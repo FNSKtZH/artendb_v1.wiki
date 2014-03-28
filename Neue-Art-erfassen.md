@@ -1,0 +1,13 @@
+Vorläufig gibt es dafür noch keinen Import.
+
+Für Einzelfälle eignet sich folgendes Vorgehen:
+
+1. Einen Editor öffnen (NICHT Word!)
+1. [Diese Vorlage](https://gist.githubusercontent.com/barbalex/9829874/raw/4e775ecc247d412e7e98e686da2958c959a1831c/artendb_vorlage_neue_floraart) kopieren und gemäss den darin enthaltenen Tipps das Dokument bzw. den neuen Datensatz erstellen
+1. [Futon öffnen](http://146.185.175.198:5984/_utils)
+1. artendb wählen
+1."New Document" klicken > Futon erstellt ein neues Dokument mit dem Feld "_id". Es enthält den [GUID](http://de.wikipedia.org/wiki/Globally_Unique_Identifier) des neuen Datensatzes
+1. Diesen GUID kopieren und im vorbereiteten Dokument als "_id" einsetzen
+1. In Futon das vollständige Dokument markieren (wenn nötig: Register "Source" wählen und den Datensatz doppelklicken) und durch das vorbereitete Dokument ersetzen
+1. In Futon "Save Document" klicken
+1. Auf [arteigenschaften.ch](http://arteigenschaften.ch) kontrollieren, ob die neue Art in der gewünschten Form erscheint
