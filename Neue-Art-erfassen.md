@@ -11,6 +11,7 @@ Für Einzelfälle eignet sich folgendes Vorgehen:
 1. [Futon öffnen](http://146.185.175.198:5984/_utils)
 1. artendb wählen
 1. "New Document" klicken 
+
     > Futon erstellt ein neues Dokument mit dem Feld "_id". Es enthält den [GUID](http://de.wikipedia.org/wiki/Globally_Unique_Identifier) des neuen Datensatzes
 1. Diesen GUID kopieren und im vorbereiteten Dokument als "_id" einsetzen
 1. In Futon das vollständige Dokument markieren (wenn nötig: Register "Source" wählen und den Datensatz doppelklicken) und durch das vorbereitete Dokument ersetzen
