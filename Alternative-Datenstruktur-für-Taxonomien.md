@@ -48,7 +48,7 @@ Man könnte dem Dokument auch eine Liste (Array) von Taxonomien verpassen. Darin
   - Beispielsweise enthält der SISF Index 2 auch nicht anerkannte Arten. Das wäre mit dieser Methodik nicht nötig: Bei der entsprechenden Art würde einfach die andere Taxonomie erfasst, inklusive des darin verwendeten Namens bzw. der allenfalls nur leicht abweichenden Schreibweise
   - Entsprechend muss für Synonyme muss auch kein neues Objekt geschaffen werden: Es ist dasselbe Objekt, einfach taxonomisch beschrieben.
 
-    > Das ist besonders praktisch, wenn z.B. der nächste Index der Flora publiziert wird<br>> einfach im bestehenden Objekt den SISF-Index 3 ergänzen.<br>Sonst: Neues Objekt schaffen. Hm. Wo sollen jetzt die Datensammlungen dran hängen? Alle zügeln? Alle kopieren? Am alten Ort belassen und über die Beziehung managen? Das ist alles nicht schön oder aufwändig
+    > Das ist besonders praktisch, wenn z.B. der nächste Index der Flora publiziert wird<br>> einfach im bestehenden Objekt den SISF-Index 3 ergänzen<br>Sonst: Neues Objekt schaffen. Hm. Wo sollen jetzt die Datensammlungen dran hängen? Alle zügeln? Alle kopieren? Am alten Ort belassen und über die Beziehung managen? Das ist alles nicht schön oder aufwändig
 
 - Neben "synonym" sind bestimmt weitere taxonomische Beziehungen denkbar. Z.B. kann eine Taxonomie prinzipiell Objekte in unterschiedliche Kategorien klassieren, deren Verhältnis zueinander ganz spezifisch definiert sind. Mit diesem Datenmodell kann wohl ziemlich alles beschrieben werden
 <br>
