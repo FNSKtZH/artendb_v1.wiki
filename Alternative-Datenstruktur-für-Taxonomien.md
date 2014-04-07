@@ -63,14 +63,14 @@ Man könnte dem Dokument auch eine Liste (Array) von Taxonomien verpassen. Darin
 
 ##Realisierung
 
-###Darstellung im Datensatz:
+###Darstellung im Datensatz
   - Taxonomien werden gleich wie die bisherige angezeigt
   - Einfach potentiell mehrere
   - Standardtaxonomie oben
 
 ###Darstellung im Baum
 
-####Variante wie bisher
+####Variante 1: Ausschliesslich nach Gruppen, Standard-Taxonomie betont
 - im Standard wird für die Darstellung im Baum die Taxonomie mit der eigenschaft "aktuelle Standardtaxonomie" = true verwendet
 - Schaltflächen für Gruppen haben rechts Aufklappsymbol
   - Der Benutzer kann hier eine andere Taxonomie wählen
@@ -78,14 +78,17 @@ Man könnte dem Dokument auch eine Liste (Array) von Taxonomien verpassen. Darin
   - Suchfeld findet Objekte aus der aktuell dargestellten Taxonomie
   - Die für die Baumdarstellung benutzte Taxonomie wird unter dem filterfenster angezeigt, z.b.: "Hierarchie nach CSCF (2009):"
 
-####Variante ohne Gruppen
+####Variante 2: Gruppenübergreifende Taxonomien möglich
 
-- Taxonomien können gruppenübergreifend sein
-- Im Grunde muss man für die Darstellung eine Taxonomie wählen und nicht eine Gruppe
-- Man kann Gruppen als Eigenschaft einer Taxonomie erfassen, um die Daten so zusammengefasst darzustellen:
-	- statt Schaltlächen sind es Optionenfelder
-	- es gibt auch "alle" (heisst: inkl. diejenigen ohne Gruppenangabe, d.h. gruppenübergreifend)
-	- im Standard sind alle gewählt
+#####Grundidee
+
+Taxonomien können gruppenübergreifend sein. Im Grunde muss man für die Darstellung eine Taxonomie wählen und nicht eine Gruppe.
+
+#####Umsetzung
+- Wenn man Gruppen behalten will: Man kann Gruppen als Eigenschaft einer Taxonomie erfassen, um die Daten so zusammengefasst darzustellen:
+  - statt Schaltlächen sind es Optionenfelder
+  - es gibt auch "alle" (heisst: inkl. diejenigen ohne Gruppenangabe, d.h. gruppenübergreifend)
+  - im Standard sind alle gewählt
 - Strukturbaum: Oberste Ebene könnte sein: 
 	"70'000 Objekte"
 	- Taxonomie 1 (anzahl)
