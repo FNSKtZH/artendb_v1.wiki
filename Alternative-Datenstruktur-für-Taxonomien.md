@@ -1,5 +1,7 @@
 Das hier ist nur für mich und etwaige Spezialisten aus den Artdatenzentren. Vorläufig ist es erst eine Idee.
 
+##Idee
+
 Man könnte dem Dokument auch eine Liste (Array) von Taxonomien verpassen. Darin würden die Informationen aller Taxonomien aufgenommen, welche dieses Objekt beschreiben. Die Taxonomie sähe am Beispiel von Thlaspi repens Maire so aus:
 ```javascript
 "Taxonomien": [
@@ -35,7 +37,7 @@ Man könnte dem Dokument auch eine Liste (Array) von Taxonomien verpassen. Darin
 ]
 ```
 
-###Vorteile:
+###Begrüpndung:
 
 - Taxonomien und Objekte sind sauber getrennt: 
   - Ein Objekt ist ein Gegenstand, der beobachtet und beschrieben werden kann. In ArtenDb interessieren Arten, Lebensräume und verwandte Konzepte (z.B. Strukturen). Ein Objekt hat zunächst mal nichts mit Taxonomien zu tun. Es wird unabhängig von taxonomischen Betrachtungen beschrieben (auch wenn taxonomische Zuweisungen mit den Eigenschaften des Objekts begründet werden)
@@ -59,22 +61,7 @@ Man könnte dem Dokument auch eine Liste (Array) von Taxonomien verpassen. Darin
 - Die Daten müssen strukturell umgebaut werden (ist aber wenig aufwändig)
 - Die Anwendung muss aufwändig umgebaut werden
 
-
-###Wechsel
-####Was machen, wenn zwei Synonyme dieselbe Datensammlung haben?
-
- - Flora FnsBis: 4 von über 3000 Arten
- - Flora RL02: 3 Synonyme (von über 3000) haben unterschiedliche Informationen
- - Flora Witt: 3 von 915 mit unterschiedlichen Informationen
- - Flora Zw77: 1 von 3340 mit geringen Unterschieden
- - Flora Zw2010: 37 von 6400 mit unterschiedlichen Informationen
- - Moose: Synonym über akzeptierte Referenz. RL04: 2 von 1200
-
-Lösung: 
-- Zuerst akzeptierte Arten importieren und Objekte daraus machen
-- Danach Synonyme importieren. Wenn die Datensammlung schon existiert: Zusätzliche Datensammlung schaffen, z.B. "Witt (1995): Informationen zum Synonym mit Taxonomie ID x" (zweiter Teil des Titels aus den nachfolgenden Feldern geholt - Datensammlung darf nicht anderst heissen). Zwei neue Felder: Typ der Ds: "Synonym-Info" und "Synonym-Info für Taxonomie-Id" > in Exportformularen nicht darstellen (würde überladen) - kommt über die gleichen Feldnamen eh mit
-
-
+##Wechsel
 ####Wie machen:
 - Darstellung im Datensatz:
 	- Taxonomien werden gleich wie die bisherige angezeigt
@@ -152,3 +139,14 @@ Vorgehen:
 		- Objekt speichern
 - Anwendung anpassen
 - Import wiederholen
+
+####Was machen, wenn zwei Synonyme dieselbe Datensammlung haben?
+
+ - Flora FnsBis: 4 von über 3000 Arten
+ - Flora RL02: 3 Synonyme (von über 3000) haben unterschiedliche Informationen
+ - Flora Witt: 3 von 915 mit unterschiedlichen Informationen
+ - Flora Zw77: 1 von 3340 mit geringen Unterschieden
+ - Flora Zw2010: 37 von 6400 mit unterschiedlichen Informationen
+ - Moose: Synonym über akzeptierte Referenz. RL04: 2 von 1200
+
+Lösung: Die von SISF Index 2 geschaffenen, "virtuellen" Objekte (virtuell, da es nicht wirklich andere Objekte sind, sondern dieselben aber in einer anderen Taxonomie beschrieben) in der Datenbank als eigene Objekte belassen. Diese Lösung ist richtig, weil der SISF Index 2 nicht verändert werden sollte (und wir nicht zuständig sind). 
