@@ -94,13 +94,15 @@ Wenn man **Gruppen** behalten will, kann man sie als Eigenschaft einer Taxonomie
 
 **Strukturbaum**: Oberste Ebene könnte sein:
 
-	```"70'000 Objekte"
-	- Taxonomie 1 (anzahl)
-		- taxonomieeigene Hierarchie nach parent
-	- Taxonomie 2 (anzahl)
-		- taxonomieeigene Hierarchie nach parent
-	- Objekte ohne Taxonomie (anzahl)
-		- mit _id aufgelistet```
+```
+"70'000 Objekte"
+- Taxonomie 1 (anzahl)
+	- taxonomieeigene Hierarchie nach parent
+- Taxonomie 2 (anzahl)
+	- taxonomieeigene Hierarchie nach parent
+- Objekte ohne Taxonomie (anzahl)
+		- mit _id aufgelistet
+```
 
 Taxonomien definieren ihre **Hierarchie** über das Feld "Parent"
 - so können Hierarchien gebaut werden, die auf beliebigen Stufen enden (Familie, Gattung, Art, Unterart...)
