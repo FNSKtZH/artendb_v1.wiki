@@ -38,9 +38,9 @@ Man könnte dem Dokument auch eine Liste (Array) von Taxonomien verpassen. Darin
 Vorteile:
 
 - Taxonomien und Objekte sind sauber getrennt: 
-  - Ein Objekt ist ein Objekt und hat zunächst mal nichts mit Taxonomien zu tun. Es wird unabhängig von taxonomischen Betrachtungen beschrieben
-  - Erstellt jemand eine Taxonomie und beschreibt darin dieses Objekt, so bleibt das eigentliche Objekt genau so bestehen, wie es ist. Der Taxonomist hat ihm lediglich eine Rolle in seiner Sicht der Welt bzw. der biologischen Systematik gegeben
-  - Diese Informationen sind konzeptionell vom Objekt völlig unabhängig und könnten somit auch völlig getrennt gespeichert werden - mit einem Verweis über die GUID des Objekts. Weil sie aber fast immer gemeinsam mit dem Objekt abgefragt werden, werden sie im Objekt in die Eigenschaft "Taxonomien" eingefügt
+  - Ein Objekt ist ein Gegenstand, der beobachtet und beschrieben werden kann. In ArtenDb interessieren Arten, Lebensräume und verwandte Konzepte (z.B. Strukturen). Ein Objekt hat zunächst mal nichts mit Taxonomien zu tun. Es wird unabhängig von taxonomischen Betrachtungen beschrieben
+  - Eine Taxonomie ist ein Konzept. Eine Sicht der Welt, bzw. der biologischen Systematik. Erstellt jemand eine Taxonomie und beschreibt darin ein Objekt, so bleibt das eigentliche Objekt genau so bestehen, wie es ist. Der Taxonomist hat ihm lediglich eine Rolle in seiner Sicht der Welt zugewiesen
+  - Diese Informationen sind konzeptionell vom Objekt unabhängig und könnten somit auch getrennt gespeichert werden - mit einem Verweis über die GUID des Objekts. Weil sie aber fast immer gemeinsam mit dem Objekt abgefragt werden, werden sie im Objekt in die Eigenschaft "Taxonomien" eingefügt
 - Für Synonyme muss kein neues Objekt geschaffen werden: Es ist dasselbe Objekt, einfach taxonomisch beschrieben<br>
   Das ist besonders praktisch, wenn z.B. der nächste Index der Flora publiziert wird > einfach im bestehenden Objekt den SISF-Index 3 ergänzen. Sonst: Neues Objekt schaffen. Hm. Wo sollen jetzt die Datensammlungen dran hängen? Alle zügeln? Alle kopieren? Am alten Ort belassen und über die Beziehung managen? Das ist alles nicht schön oder aufwändig. Am besten ist wohl die letzte Variante
 - Objekte haben automatisch alle Eigenschaften, welche mit Bezug auf andere Taxonomien erhoben wurden. Kein Aufwand in Exporten, Schnittstellen und der Benutzeroberfläche!
