@@ -23,21 +23,14 @@ Man könnte dem Dokument auch eine Liste (Array) von Taxonomien verpassen. Darin
 		}
 	},
 	{
-		"Name": "SISF Index 2 (2005)",
-		"Beschreibung": "D. Aeschimann & C. Heitz: Synonymie-Index der Schweizer Flora (2005). Zweite Auflage. Eigenschaften von 7973 Pflanzenarten. Arten mit NR > 1000000 von der FNS provisorisch ergänzt",
-		"Datenstand": "2007.05.08",
-		"Link": "http://www.infoflora.ch/de/daten-beziehen/standard-artenliste.html",
+		"Name": "Eine andere Taxonomie",
+		"Beschreibung": "z.B. von Landolt, Klötzli...",
+		"Datenstand": "irgendwann",
+		"Link": "http://www.irgendwo.ch",
 		"Daten": {
-			"Taxonomie ID": 419100,
-			"Familie": "Brassicaceae",
-			"Gattung": "Thlaspi",
-			"Art": "rotundifolium",
-			"Autor": "(L.) Gaudin s.str.",
-			"Artname": "Thlaspi rotundifolium (L.) Gaudin s.str.",
-			"Artname vollständig": "Thlaspi rotundifolium (L.) Gaudin s.str. (Rundblättriges Täschelkraut)",
-			"Status": "akzeptierter Name",
-			"Name Deutsch": "Rundblättriges Täschelkraut",
-			"Referenzwerke": "Binz, A. & Ch. Heitz (1990). Schul- und Exkursionsflora für die Schweiz. Ed. 19  /  Lauber, K. & G. Wagner (2001). Flora Helvetica  /  Hess, H. & al. (1976-1980). Flora der Schweiz. Ed. 2  /  Welten, M. & R. Sutter (1982). Verbreitungsatlas der Farn- und Blütenpflanzen der Schweiz  /  Landolt, E. (1977). Ökologische Zeigerwerte zur Schweizer Flora  /  Landolt, E. (1991). Gefährdung der Farn- und Blütenpflanzen in der Schweiz mit gesamtschweizerischen und regionalen roten Listen"
+			"Taxonomie ID": xxx,
+			"feld1": "xx",
+			"feld2": "yy"
 	}
 ]
 ```
