@@ -35,7 +35,7 @@ Man könnte dem Dokument auch eine Liste (Array) von Taxonomien verpassen. Darin
 ]
 ```
 
-Vorteile:
+###Vorteile:
 
 - Taxonomien und Objekte sind sauber getrennt: 
   - Ein Objekt ist ein Gegenstand, der beobachtet und beschrieben werden kann. In ArtenDb interessieren Arten, Lebensräume und verwandte Konzepte (z.B. Strukturen). Ein Objekt hat zunächst mal nichts mit Taxonomien zu tun. Es wird unabhängig von taxonomischen Betrachtungen beschrieben (auch wenn taxonomische Zuweisungen mit den Eigenschaften des Objekts begründet werden)
@@ -54,27 +54,28 @@ Vorteile:
 <br><br>
 - Das Datenmodell ist einheitlicher und einfacher - eleganter
 
-Nachteile:
+###Nachteile:
 
 - Die Daten müssen strukturell umgebaut werden (ist aber wenig aufwändig)
 - Die Anwendung muss aufwändig umgebaut werden
 
 
+###Wechsel
+####Was machen, wenn zwei Synonyme dieselbe Datensammlung haben?
 
-Was machen, wenn zwei Synonyme dieselbe Datensammlung haben?
-
- - Flora Artwert: Denjenigen nehmen, bei dem "Information original" leer ist > keine Probleme
  - Flora FnsBis: 4 von über 3000 Arten
  - Flora RL02: 3 Synonyme (von über 3000) haben unterschiedliche Informationen
  - Flora Witt: 3 von 915 mit unterschiedlichen Informationen
  - Flora Zw77: 1 von 3340 mit geringen Unterschieden
  - Flora Zw2010: 37 von 6400 mit unterschiedlichen Informationen
  - Moose: Synonym über akzeptierte Referenz. RL04: 2 von 1200
- <br>Lösung: Zuerst akzeptierte Arten importieren und Objekte daraus machen. Danach Synonyme importieren: Wenn die Datensammlung schon existiert: Zusätzliche Datensammlung schaffen, z.B. "Witt (1995): Informationen zum Synonym mit Taxonomie ID x" (zweiter Teil des Titels aus den nachfolgenden Feldern geholt - Datensammlung darf nicht anderst heissen). Zwei neue Felder: Typ der Ds: "Synonym-Info" und "Synonym-Info für Taxonomie-Id" > in Exportformularen nicht darstellen (würde überladen) - kommt über die gleichen Feldnamen eh mit.<br>Nicht vergessen: Dieses komplizierte Vorgehen muss auch bei gewöhnlichen Importen gewählt werden!
-- Die Suche muss für Taxonomische Einheiten erweitert werden, die nicht im Baum erscheinen
+
+Lösung: 
+- Zuerst akzeptierte Arten importieren und Objekte daraus machen
+- Danach Synonyme importieren. Wenn die Datensammlung schon existiert: Zusätzliche Datensammlung schaffen, z.B. "Witt (1995): Informationen zum Synonym mit Taxonomie ID x" (zweiter Teil des Titels aus den nachfolgenden Feldern geholt - Datensammlung darf nicht anderst heissen). Zwei neue Felder: Typ der Ds: "Synonym-Info" und "Synonym-Info für Taxonomie-Id" > in Exportformularen nicht darstellen (würde überladen) - kommt über die gleichen Feldnamen eh mit
 
 
-Wie machen:
+####Wie machen:
 - Darstellung im Datensatz:
 	- Taxonomien werden gleich wie die bisherige angezeigt
 	- Einfach potentiell mehrere
