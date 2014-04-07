@@ -38,14 +38,14 @@ Man könnte dem Dokument auch eine Liste (Array) von Taxonomien verpassen. Darin
 Vorteile:
 
 - Taxonomien und Objekte sind sauber getrennt: 
-  - Ein Objekt ist ein Gegenstand, der beobachtet und beschrieben werden kann. In ArtenDb interessieren Arten, Lebensräume und verwandte Konzepte (z.B. Strukturen). Ein Objekt hat zunächst mal nichts mit Taxonomien zu tun. Es wird unabhängig von taxonomischen Betrachtungen beschrieben
+  - Ein Objekt ist ein Gegenstand, der beobachtet und beschrieben werden kann. In ArtenDb interessieren Arten, Lebensräume und verwandte Konzepte (z.B. Strukturen). Ein Objekt hat zunächst mal nichts mit Taxonomien zu tun. Es wird unabhängig von taxonomischen Betrachtungen beschrieben (auch wenn taxonomische Zuweisungen mit den Eigenschaften des Objekts begründet werden)
   - Eine Taxonomie ist ein Konzept. Eine Sicht der Welt, bzw. der biologischen Systematik. Erstellt jemand eine Taxonomie und beschreibt darin ein Objekt, so bleibt das eigentliche Objekt genau so bestehen, wie es ist. Der Taxonomist hat ihm lediglich eine Rolle in seiner Sicht der Welt zugewiesen
   - Diese Informationen sind konzeptionell vom Objekt unabhängig und könnten somit auch getrennt gespeichert werden - mit einem Verweis über die GUID des Objekts. Weil sie aber fast immer gemeinsam mit dem Objekt abgefragt werden, werden sie im Objekt in die Eigenschaft "Taxonomien" eingefügt
 <br>
 - Eine Taxonomie muss Arten aus anderen Taxonomien nicht (mehr) beschreiben
   - Beispielsweise enthält der SISF Index 2 auch nicht anerkannte Arten. Das wäre mit dieser Methodik nicht nötig: Bei der entsprechenden Art würde einfach die andere Taxonomie erfasst, inklusive des darin verwendeten Namens bzw. der allenfalls nur leicht abweichenden Schreibweise
   - Entsprechend muss für Synonyme muss auch kein neues Objekt geschaffen werden: Es ist dasselbe Objekt, einfach taxonomisch beschrieben.<br><br>
-  '''Das ist besonders praktisch, wenn z.B. der nächste Index der Flora publiziert wird > einfach im bestehenden Objekt den SISF-Index 3 ergänzen. Sonst: Neues Objekt schaffen. Hm. Wo sollen jetzt die Datensammlungen dran hängen? Alle zügeln? Alle kopieren? Am alten Ort belassen und über die Beziehung managen? Das ist alles nicht schön oder aufwändig. Am besten ist wohl die letzte Variante'''
+  ```Das ist besonders praktisch, wenn z.B. der nächste Index der Flora publiziert wird > einfach im bestehenden Objekt den SISF-Index 3 ergänzen. Sonst: Neues Objekt schaffen. Hm. Wo sollen jetzt die Datensammlungen dran hängen? Alle zügeln? Alle kopieren? Am alten Ort belassen und über die Beziehung managen? Das ist alles nicht schön oder aufwändig. Am besten ist wohl die letzte Variante```
   - Neben "synonyme" sind bestimmt weitere taxonomische Beziehungen denkbar. Z.B. kann eine Taxonomie prinzipiell Objekte in unterschiedliche Kategorien klassieren, deren Verhältnis zueinander ganz spezifisch definiert sind. Mit diesem Datenmodell kann wohl ziemlich alles beschrieben werden
 <br>
 - Objekte haben automatisch alle Eigenschaften, welche mit Bezug auf andere Taxonomien erhoben wurden. Kein Aufwand in Exporten, Schnittstellen und der Benutzeroberfläche!
