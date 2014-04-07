@@ -74,25 +74,25 @@ Das Datenmodell ist einheitlicher und einfacher - eleganter.
 
 Im Standard wird für die Darstellung im Baum die Taxonomie mit der eigenschaft `"aktuelle Standardtaxonomie" = true` verwendet.
 
-Schaltflächen für Gruppen haben rechts ein Aufklappsymbol
+Schaltflächen für Gruppen haben rechts ein Aufklappsymbol:
 - Der Benutzer kann hier eine andere Taxonomie wählen
 - Der Baum wird danach neu aufgebaut
-- Suchfeld findet Objekte aus der aktuell dargestellten Taxonomie
+- Das Suchfeld findet Objekte aus der aktuell dargestellten Taxonomie
 - Die für die Baumdarstellung benutzte Taxonomie wird unter dem filterfenster angezeigt, z.b.: "Hierarchie nach CSCF (2009):"
 
-####Variante 2: Gruppenübergreifende Taxonomien möglich
+####Variante 2: Gruppenübergreifende Taxonomien ermöglichen
 
 #####Grundidee
 
-Taxonomien können gruppenübergreifend sein. Im Grunde muss man für die Darstellung eine Taxonomie wählen und nicht eine Gruppe.
+Taxonomien können gruppenübergreifend sein. Im Grunde muss man für die Darstellung eine Taxonomie wählen und nicht eine Gruppe. Genauso, wie man für die Bestimmung das Bestimmungswerk benutzt.
 
 #####Umsetzung
-Wenn man *Gruppen* behalten will, kann man sie als Eigenschaft einer Taxonomie erfassen (statt wie bisher als Eigenschaft des Objekts), um die Daten so zusammengefasst darzustellen:
+Wenn man **Gruppen** behalten will, kann man sie als Eigenschaft einer Taxonomie erfassen (statt wie bisher als Eigenschaft des Objekts), um die Daten so zusammengefasst darzustellen:
   - statt Schaltlächen sind es Optionenfelder
   - es gibt auch "alle" und "gruppenübergreifend" (erst, wenn eine solche Taxonomie existiert)
   - im Standard sind alle gewählt
 
-*Strukturbaum*: Oberste Ebene könnte sein: 
+**Strukturbaum**: Oberste Ebene könnte sein: 
 	"70'000 Objekte"
 	- Taxonomie 1 (anzahl)
 		- taxonomieeigene Hierarchie nach parent
@@ -101,15 +101,15 @@ Wenn man *Gruppen* behalten will, kann man sie als Eigenschaft einer Taxonomie e
 	- Objekte ohne Taxonomie (anzahl)
 		- mit _id aufgelistet
 
-Taxonomien definieren ihre *Hierarchie* über das Feld "Parent"
+Taxonomien definieren ihre **Hierarchie** über das Feld "Parent"
 - so können Hierarchien gebaut werden, die auf beliebigen Stufen enden (Familie, Gattung, Art, Unterart...)
 - es gibt automatisch Objekte jeder Stufe. Niemand muss mehr Gattungen und Familien als Art erfassen
 - man kann ALLE Hierarchien importieren. Solange sie ein Feld "parent" und einen "Namen" haben. Sie brauchen keine anderen vordefinierten Felder
 - beschriftet wird eine Hierarchiestufe immer über ihr Feld "Name"
 
-*Import von DS/BS*: Es ändert sich nichts: DS und BS werden wie bisher als Objekte in die Arrays von "Datensammlungen" bzw. "Beziehungssammlungen" bestehender Objekte eingefügt
+**Import von DS/BS**: Es ändert sich nichts: DS und BS werden wie bisher als Objekte in die Arrays von "Datensammlungen" bzw. "Beziehungssammlungen" bestehender Objekte eingefügt
 
-*Import von Taxonomien*:
+**Import von Taxonomien**:
 - zuerst allfällige fehlende Objekte importieren
 - wichtig: Hierarchie muss vollständig vorliegen
   - Feld "Parent" muss immer eine GUID enthalten,
@@ -118,18 +118,18 @@ Taxonomien definieren ihre *Hierarchie* über das Feld "Parent"
   - "Parent" = GUID heisst: Das ist die Beschreibung der Taxonomie
 - dann Taxonomien GENAU GLEICH wie DS importieren!
 
-*Import von Objekten*:
+**Import von Objekten**:
 - neu
 - einzige Bedingung: GUID
 - allfällige Informationen kommen danach als Taxonomie, BS oder DS
 - Export einer Liste von GUID's anbieten? Oder entsprechenden Dienst verlinken?
 
-*Exportieren*:
+**Exportieren**:
 - Gruppe entfällt. Zuerst werden Taxonomien gewählt
 - daraus wird die Liste der Felder generiert und filtern plus Eigenschaften wählen angeboten
 - In den Eigenschaften wird der Abschnitt Taxonomien gleich dargestellt wie Datensammlungen
 
-*Taxonomische Beziehungen*: behalten: nötig für Taxonomien, die nicht nur akzeptierte Arten enthalten.
+**Taxonomische Beziehungen**: behalten: nötig für Taxonomien, die nicht nur akzeptierte Arten enthalten.
 
 ###Vorgehen
 
