@@ -1,6 +1,6 @@
 Das hier ist nur für mich und etwaige Spezialisten aus den Artdatenzentren. Vorläufig ist es erst eine Idee.
 
-Man könnte dem Dokument auch eine Liste (Array) von Taxonomien verpassen. Darin würden alle synonymen Taxonomien aufgenommen, da sie ja dasselbe Objekt beschreiben. Die Taxonomie sähe am Beispiel von Thlaspi repens Maire so aus:
+Man könnte dem Dokument auch eine Liste (Array) von Taxonomien verpassen. Darin würden die Informationen aller Taxonomien aufgenommen, welche dieses Objekt beschreiben. Die Taxonomie sähe am Beispiel von Thlaspi repens Maire so aus:
 ```javascript
 "Taxonomien": [
 	{
