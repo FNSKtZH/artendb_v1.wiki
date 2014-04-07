@@ -37,7 +37,7 @@ Man könnte dem Dokument auch eine Liste (Array) von Taxonomien verpassen. Darin
 ]
 ```
 
-###Begründung:
+###Begründung
 
 - Taxonomien und Objekte sind sauber getrennt: 
   - Ein Objekt ist ein Gegenstand, der beobachtet und beschrieben werden kann. In ArtenDb interessieren Arten, Lebensräume und verwandte Konzepte (z.B. Strukturen). Ein Objekt hat zunächst mal nichts mit Taxonomien zu tun. Es wird unabhängig von taxonomischen Betrachtungen beschrieben (auch wenn taxonomische Zuweisungen mit den Eigenschaften des Objekts begründet werden)
@@ -56,29 +56,29 @@ Man könnte dem Dokument auch eine Liste (Array) von Taxonomien verpassen. Darin
 <br><br>
 - Das Datenmodell ist einheitlicher und einfacher - eleganter
 
-###Nachteile:
+###Nachteile
 
 - Die Daten müssen strukturell umgebaut werden (ist aber wenig aufwändig)
 - Die Anwendung muss aufwändig umgebaut werden
 
-##Wechsel
-####Wie machen:
-- Darstellung im Datensatz:
-	- Taxonomien werden gleich wie die bisherige angezeigt
-	- Einfach potentiell mehrere
-	- Standardtaxonomie oben
-- Darstellung im Baum:
-	- im Standard wird für die Darstellung im Baum die Taxonomie mit der eigenschaft "aktuelle Standardtaxonomie" = true verwendet
-	- Schaltflächen für Gruppen haben rechts Aufklappsymbol
-		- Der Benutzer kann hier eine andere Taxonomie wählen
-		- Baum wird neu danach aufgebaut
-		- Suchfeld findet Objekte aus der aktuell dargestellten Taxonomie
-		- Die für die Baumdarstellung benutzte Taxonomie wird unter dem filterfenster angezeigt, z.b.: "Hierarchie nach CSCF (2009):"
+##Realisierung
 
+###Darstellung im Datensatz:
+  - Taxonomien werden gleich wie die bisherige angezeigt
+  - Einfach potentiell mehrere
+  - Standardtaxonomie oben
 
+###Darstellung im Baum
 
+####Variante wie bisher
+- im Standard wird für die Darstellung im Baum die Taxonomie mit der eigenschaft "aktuelle Standardtaxonomie" = true verwendet
+- Schaltflächen für Gruppen haben rechts Aufklappsymbol
+  - Der Benutzer kann hier eine andere Taxonomie wählen
+  - Baum wird neu danach aufgebaut
+  - Suchfeld findet Objekte aus der aktuell dargestellten Taxonomie
+  - Die für die Baumdarstellung benutzte Taxonomie wird unter dem filterfenster angezeigt, z.b.: "Hierarchie nach CSCF (2009):"
 
-Darstellungsvariante ohne Gruppen:
+####Variante ohne Gruppen
 
 - Taxonomien können gruppenübergreifend sein
 - Im Grunde muss man für die Darstellung eine Taxonomie wählen und nicht eine Gruppe
@@ -121,7 +121,8 @@ Darstellungsvariante ohne Gruppen:
 - Taxonomische Beziehungen:
 	- behalten: nötig für Taxonomien, die nicht nur akzeptierte Arten enthalten
 
-Vorgehen:
+###Vorgehen
+
 - lokal Projekt für Datenumwandlung erstellen:
 	- fehlende Objekte erstellen:
 		- jedes Objekt laden
