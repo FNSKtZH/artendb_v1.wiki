@@ -1,4 +1,4 @@
-Das hier ist nur für mich und etwaige Spezialisten aus den Artdatenzentren. Vorläufig ist es erst eine Idee.
+Das hier ist nur für mich und etwaige Spezialisten aus den Artdatenzentren gedacht. Vorläufig ist es erst eine Idee.
 
 ##Idee
 
@@ -39,22 +39,22 @@ Man könnte dem Dokument auch eine Liste (Array) von Taxonomien verpassen. Darin
 
 ###Begründung
 
-- Taxonomien und Objekte sind sauber getrennt
-  - Ein Objekt ist ein Gegenstand, der beobachtet und beschrieben werden kann. In ArtenDb interessieren Arten, Lebensräume und verwandte Konzepte (z.B. Strukturen). Ein Objekt hat zunächst mal nichts mit Taxonomien zu tun. Es wird unabhängig von taxonomischen Betrachtungen beschrieben (auch wenn taxonomische Zuweisungen mit den Eigenschaften des Objekts begründet werden)
-  - Eine Taxonomie ist ein Konzept. Eine Sicht der Welt, bzw. der biologischen Systematik. Erstellt jemand eine Taxonomie und beschreibt darin ein Objekt, so bleibt das eigentliche Objekt genau so bestehen, wie es ist. Der Taxonomist hat ihm lediglich eine Rolle in seiner Sicht der Welt zugewiesen
-  - Diese Informationen sind konzeptionell vom Objekt unabhängig und könnten somit auch getrennt gespeichert werden - mit einem Verweis über die GUID des Objekts. Weil sie aber fast immer gemeinsam mit dem Objekt abgefragt werden, werden sie im Objekt in die Eigenschaft "Taxonomien" eingefügt
-<br>
-- Eine Taxonomie muss Arten aus anderen Taxonomien nicht (mehr) beschreiben
-  - Beispielsweise enthält der SISF Index 2 auch nicht anerkannte Arten. Das wäre mit dieser Methodik nicht nötig: Bei der entsprechenden Art würde einfach die andere Taxonomie erfasst, inklusive des darin verwendeten Namens bzw. der allenfalls nur leicht abweichenden Schreibweise
-  - Entsprechend muss für Synonyme muss auch kein neues Objekt geschaffen werden: Es ist dasselbe Objekt, einfach taxonomisch beschrieben.
+Taxonomien und Objekte sind sauber getrennt:
+- Ein Objekt ist ein Gegenstand, der beobachtet und beschrieben werden kann. In ArtenDb interessieren Arten, Lebensräume und verwandte Konzepte (z.B. Strukturen). Ein Objekt hat zunächst mal nichts mit Taxonomien zu tun. Es wird unabhängig von taxonomischen Betrachtungen beschrieben (auch wenn taxonomische Zuweisungen mit den Eigenschaften des Objekts begründet werden)
+- Eine Taxonomie ist ein Konzept. Eine Sicht der Welt, bzw. der biologischen Systematik. Erstellt jemand eine Taxonomie und beschreibt darin ein Objekt, so bleibt das eigentliche Objekt genau so bestehen, wie es ist. Der Taxonomist hat ihm lediglich eine Rolle in seiner Sicht der Welt zugewiesen
+- Diese Informationen sind konzeptionell vom Objekt unabhängig und könnten somit auch getrennt gespeichert werden - mit einem Verweis über die GUID des Objekts. Weil sie aber fast immer gemeinsam mit dem Objekt abgefragt werden, werden sie im Objekt in die Eigenschaft "Taxonomien" eingefügt
 
-    > Das ist besonders praktisch, wenn z.B. der nächste Index der Flora publiziert wird<br>> einfach im bestehenden Objekt den SISF-Index 3 ergänzen<br>Sonst: Neues Objekt schaffen. Hm. Wo sollen jetzt die Datensammlungen dran hängen? Alle zügeln? Alle kopieren? Am alten Ort belassen und über die Beziehung managen? Das ist alles nicht schön oder aufwändig
+Eine Taxonomie muss Arten aus anderen Taxonomien nicht (mehr) beschreiben:
+- Beispielsweise enthält der SISF Index 2 auch nicht anerkannte Arten. Das wäre mit dieser Methodik nicht nötig: Bei der entsprechenden Art würde einfach die andere Taxonomie erfasst, inklusive des darin verwendeten Namens bzw. der allenfalls nur leicht abweichenden Schreibweise
+- Entsprechend muss für Synonyme muss auch kein neues Objekt geschaffen werden: Es ist dasselbe Objekt, einfach taxonomisch beschrieben.
 
-- Neben "synonym" sind bestimmt weitere taxonomische Beziehungen denkbar. Z.B. kann eine Taxonomie prinzipiell Objekte in unterschiedliche Kategorien klassieren, deren Verhältnis zueinander ganz spezifisch definiert sind. Mit diesem Datenmodell kann wohl ziemlich alles beschrieben werden
-<br>
-- Objekte haben automatisch alle Eigenschaften, welche mit Bezug auf andere Taxonomien erhoben wurden. Kein Aufwand in Exporten, Schnittstellen und der Benutzeroberfläche!
-<br><br>
-- Das Datenmodell ist einheitlicher und einfacher - eleganter
+  > Das ist besonders praktisch, wenn z.B. der nächste Index der Flora publiziert wird<br>> einfach im bestehenden Objekt den SISF-Index 3 ergänzen<br>Sonst: Neues Objekt schaffen. Hm. Wo sollen jetzt die Datensammlungen dran hängen? Alle zügeln? Alle kopieren? Am alten Ort belassen und über die Beziehung managen? Das ist alles nicht schön oder aufwändig
+
+Neben "synonym" sind bestimmt weitere taxonomische Beziehungen denkbar. Z.B. kann eine Taxonomie prinzipiell Objekte in unterschiedliche Kategorien klassieren, deren Verhältnis zueinander ganz spezifisch definiert sind. Mit diesem Datenmodell kann wohl ziemlich alles beschrieben werden.
+
+Objekte haben automatisch alle Eigenschaften, welche mit Bezug auf andere Taxonomien erhoben wurden. Kein Aufwand in Exporten, Schnittstellen und der Benutzeroberfläche!
+
+Das Datenmodell ist einheitlicher und einfacher - eleganter.
 
 ###Nachteile
 
@@ -64,19 +64,21 @@ Man könnte dem Dokument auch eine Liste (Array) von Taxonomien verpassen. Darin
 ##Realisierung
 
 ###Darstellung im Datensatz
-  - Taxonomien werden gleich wie die bisherige angezeigt
-  - Einfach potentiell mehrere
-  - Standardtaxonomie oben
+- Taxonomien werden gleich wie die bisherige angezeigt
+- Einfach potentiell mehrere
+- Die Standardtaxonomie wird zuoberst angezeigt
 
 ###Darstellung im Baum
 
 ####Variante 1: Ausschliesslich nach Gruppen, Standard-Taxonomie betont
-- im Standard wird für die Darstellung im Baum die Taxonomie mit der eigenschaft `"aktuelle Standardtaxonomie" = true` verwendet
-- Schaltflächen für Gruppen haben rechts ein Aufklappsymbol
-  - Der Benutzer kann hier eine andere Taxonomie wählen
-  - Baum wird danach neu aufgebaut
-  - Suchfeld findet Objekte aus der aktuell dargestellten Taxonomie
-  - Die für die Baumdarstellung benutzte Taxonomie wird unter dem filterfenster angezeigt, z.b.: "Hierarchie nach CSCF (2009):"
+
+Im Standard wird für die Darstellung im Baum die Taxonomie mit der eigenschaft `"aktuelle Standardtaxonomie" = true` verwendet.
+
+Schaltflächen für Gruppen haben rechts ein Aufklappsymbol
+- Der Benutzer kann hier eine andere Taxonomie wählen
+- Der Baum wird danach neu aufgebaut
+- Suchfeld findet Objekte aus der aktuell dargestellten Taxonomie
+- Die für die Baumdarstellung benutzte Taxonomie wird unter dem filterfenster angezeigt, z.b.: "Hierarchie nach CSCF (2009):"
 
 ####Variante 2: Gruppenübergreifende Taxonomien möglich
 
@@ -85,11 +87,12 @@ Man könnte dem Dokument auch eine Liste (Array) von Taxonomien verpassen. Darin
 Taxonomien können gruppenübergreifend sein. Im Grunde muss man für die Darstellung eine Taxonomie wählen und nicht eine Gruppe.
 
 #####Umsetzung
-- Wenn man Gruppen behalten will, kann man sie als Eigenschaft einer Taxonomie erfassen (statt wie bisher als Eigenschaft des Objekts), um die Daten so zusammengefasst darzustellen:
+Wenn man *Gruppen* behalten will, kann man sie als Eigenschaft einer Taxonomie erfassen (statt wie bisher als Eigenschaft des Objekts), um die Daten so zusammengefasst darzustellen:
   - statt Schaltlächen sind es Optionenfelder
   - es gibt auch "alle" und "gruppenübergreifend" (erst, wenn eine solche Taxonomie existiert)
   - im Standard sind alle gewählt
-- Strukturbaum: Oberste Ebene könnte sein: 
+
+*Strukturbaum*: Oberste Ebene könnte sein: 
 	"70'000 Objekte"
 	- Taxonomie 1 (anzahl)
 		- taxonomieeigene Hierarchie nach parent
@@ -97,32 +100,36 @@ Taxonomien können gruppenübergreifend sein. Im Grunde muss man für die Darste
 		- taxonomieeigene Hierarchie nach parent
 	- Objekte ohne Taxonomie (anzahl)
 		- mit _id aufgelistet
-- Taxonomien definieren ihre Hierarchie über das Feld "Parent"
-	- so können Hierarchien gebaut werden, die auf beliebigen Stufen enden (Familie, Gattung, Art, Unterart...)
-	- es gibt automatisch Objekte jeder Stufe. Niemand muss mehr Gattungen und Familien als Art erfassen
-	- man kann ALLE Hierarchien importieren. Solange sie ein Feld "parent" und einen "Namen" haben. Sie brauchen keine anderen vordefinierten Felder
-	- beschriftet wird eine Hierarchiestufe immer über ihr Feld "Name"
-- Import von DS/BS:
-	- es ändert sich nichts: DS und BS werden wie bisher als Objekte in die Arrays von "Datensammlungen" bzw. "Beziehungssammlungen" bestehender Objekte eingefügt
-- Import von Taxonomien:
-	- zuerst allfällige fehlende Objekte importieren
-	- wichtig: Hierarchie muss vollständig vorliegen
-		- Feld "Parent" muss immer eine GUID enthalten,
-		- diese muss in arteigenschaften.ch existieren,
-		- und für diesen Parent muss im Import ein die Taxonomie beschreibender Datensatz existieren
-		- "Parent" = GUID heisst: Das ist die Beschreibung der Taxonomie
-	- dann Taxonomien GENAU GLEICH wie DS importieren!
-- Import von Objekten:
-	- neu
-	- einzige Bedingung: GUID
-	- allfällige Informationen kommen danach als Taxonomie, BS oder DS
-	- Export einer Liste von GUID's anbieten? Oder entsprechenden Dienst verlinken?
-- Exportieren:
-	- Gruppe entfällt. Zuerst werden Taxonomien gewählt
-	- daraus wird die Liste der Felder generiert und filtern plus Eigenschaften wählen angeboten
-	- In den Eigenschaften wird der Abschnitt Taxonomien gleich dargestellt wie Datensammlungen
-- Taxonomische Beziehungen:
-	- behalten: nötig für Taxonomien, die nicht nur akzeptierte Arten enthalten
+
+Taxonomien definieren ihre *Hierarchie* über das Feld "Parent"
+- so können Hierarchien gebaut werden, die auf beliebigen Stufen enden (Familie, Gattung, Art, Unterart...)
+- es gibt automatisch Objekte jeder Stufe. Niemand muss mehr Gattungen und Familien als Art erfassen
+- man kann ALLE Hierarchien importieren. Solange sie ein Feld "parent" und einen "Namen" haben. Sie brauchen keine anderen vordefinierten Felder
+- beschriftet wird eine Hierarchiestufe immer über ihr Feld "Name"
+
+*Import von DS/BS*: Es ändert sich nichts: DS und BS werden wie bisher als Objekte in die Arrays von "Datensammlungen" bzw. "Beziehungssammlungen" bestehender Objekte eingefügt
+
+*Import von Taxonomien*:
+- zuerst allfällige fehlende Objekte importieren
+- wichtig: Hierarchie muss vollständig vorliegen
+  - Feld "Parent" muss immer eine GUID enthalten,
+  - diese muss in arteigenschaften.ch existieren,
+  - und für diesen Parent muss im Import ein die Taxonomie beschreibender Datensatz existieren
+  - "Parent" = GUID heisst: Das ist die Beschreibung der Taxonomie
+- dann Taxonomien GENAU GLEICH wie DS importieren!
+
+*Import von Objekten*:
+- neu
+- einzige Bedingung: GUID
+- allfällige Informationen kommen danach als Taxonomie, BS oder DS
+- Export einer Liste von GUID's anbieten? Oder entsprechenden Dienst verlinken?
+
+*Exportieren*:
+- Gruppe entfällt. Zuerst werden Taxonomien gewählt
+- daraus wird die Liste der Felder generiert und filtern plus Eigenschaften wählen angeboten
+- In den Eigenschaften wird der Abschnitt Taxonomien gleich dargestellt wie Datensammlungen
+
+*Taxonomische Beziehungen*: behalten: nötig für Taxonomien, die nicht nur akzeptierte Arten enthalten.
 
 ###Vorgehen
 
