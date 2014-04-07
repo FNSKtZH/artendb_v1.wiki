@@ -141,7 +141,7 @@ Man könnte dem Dokument auch eine Liste (Array) von Taxonomien verpassen. Darin
 - Anwendung anpassen
 - Import wiederholen
 
-####Was machen, wenn zwei Synonyme dieselbe Datensammlung haben?
+###Was machen, wenn zwei Synonyme dieselbe Datensammlung haben?
 
  - Flora FnsBis: 4 von über 3000 Arten
  - Flora RL02: 3 Synonyme (von über 3000) haben unterschiedliche Informationen
