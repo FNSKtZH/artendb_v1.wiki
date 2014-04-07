@@ -23,14 +23,14 @@ Man könnte dem Dokument auch eine Liste (Array) von Taxonomien verpassen. Darin
 		}
 	},
 	{
-		"Name": "Eine andere Taxonomie",
-		"Beschreibung": "z.B. von Landolt, Klötzli...",
+		"Name": "Aeschimann, D. & H. M. Burdet (2005)",
+		"Beschreibung": "Flore de la Suisse et des territoires limitrophes. Le Nouveau Binz. Ed. 3",
 		"Datenstand": "irgendwann",
 		"Link": "http://www.irgendwo.ch",
 		"Daten": {
 			"Taxonomie ID": xxx,
-			"feld1": "xx",
-			"feld2": "yy"
+			"Artname vollständig": "xx",
+			"weitere Felder": "yy"
 	}
 ]
 ```
