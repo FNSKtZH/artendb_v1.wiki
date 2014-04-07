@@ -101,36 +101,37 @@ Wenn man **Gruppen** behalten will, kann man sie als Eigenschaft einer Taxonomie
 - Taxonomie 2 (anzahl)
 	- taxonomieeigene Hierarchie nach parent
 - Objekte ohne Taxonomie (anzahl)
-		- mit _id aufgelistet
+	- mit _id aufgelistet
 ```
 
-Taxonomien definieren ihre **Hierarchie** über das Feld "Parent"
-- so können Hierarchien gebaut werden, die auf beliebigen Stufen enden (Familie, Gattung, Art, Unterart...)
-- es gibt automatisch Objekte jeder Stufe. Niemand muss mehr Gattungen und Familien als Art erfassen
-- man kann ALLE Hierarchien importieren. Solange sie ein Feld "parent" und einen "Namen" haben. Sie brauchen keine anderen vordefinierten Felder
-- beschriftet wird eine Hierarchiestufe immer über ihr Feld "Name"
+Taxonomien definieren ihre **Hierarchie** über das Feld "Parent":
+- So können Hierarchien gebaut werden, die auf beliebigen Stufen enden (Familie, Gattung, Art, Unterart...)
+- Es gibt automatisch Objekte jeder Stufe. Niemand muss mehr Gattungen und Familien als Art erfassen
+- Man kann ALLE Hierarchien importieren. Solange sie ein Feld "parent" und einen "Namen" haben. Sie brauchen keine anderen vordefinierten Felder
+- Beschriftet wird eine Hierarchiestufe immer über ihr Feld "Name"
 
-**Import von DS/BS**: Es ändert sich nichts: DS und BS werden wie bisher als Objekte in die Arrays von "Datensammlungen" bzw. "Beziehungssammlungen" bestehender Objekte eingefügt
+**Import von DS/BS**: Es ändert sich nichts: DS und BS werden wie bisher als Objekte in die Arrays von "Datensammlungen" bzw. "Beziehungssammlungen" bestehender Objekte eingefügt.
 
 **Import von Taxonomien**:
-- zuerst allfällige fehlende Objekte importieren
-- wichtig: Hierarchie muss vollständig vorliegen
+- Zuerst allfällige fehlende Objekte importieren
+- Wichtig: Die Hierarchie muss vollständig vorliegen
   - Feld "Parent" muss immer eine GUID enthalten,
   - diese muss in arteigenschaften.ch existieren,
   - und für diesen Parent muss im Import ein die Taxonomie beschreibender Datensatz existieren
   - "Parent" = GUID heisst: Das ist die Beschreibung der Taxonomie
-- dann Taxonomien GENAU GLEICH wie DS importieren!
+- dann Taxonomien gleich wie DS importieren.
 
-**Import von Objekten**:
-- neu
+**Import von Objekten** (neu):
 - einzige Bedingung: GUID
 - allfällige Informationen kommen danach als Taxonomie, BS oder DS
-- Export einer Liste von GUID's anbieten? Oder entsprechenden Dienst verlinken?
+- ArtenDb erstellt intern die gewünschte Anzahl Objekte
+- der Benutzer erhält die GUID's als Download
+- er kann danach die entsprechende Taxonomie importieren
 
 **Exportieren**:
 - Gruppe entfällt. Zuerst werden Taxonomien gewählt
-- daraus wird die Liste der Felder generiert und filtern plus Eigenschaften wählen angeboten
-- In den Eigenschaften wird der Abschnitt Taxonomien gleich dargestellt wie Datensammlungen
+- daraus wird die Liste der Felder generiert und "filtern" plus "Eigenschaften wählen" angeboten
+- In den Eigenschaften wird der Abschnitt "Taxonomien" gleich dargestellt wie "Datensammlungen"
 
 **Taxonomische Beziehungen**: behalten: nötig für Taxonomien, die nicht nur akzeptierte Arten enthalten.
 
