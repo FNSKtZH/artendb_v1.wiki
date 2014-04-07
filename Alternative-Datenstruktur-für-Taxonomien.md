@@ -37,8 +37,10 @@ Man könnte dem Dokument auch eine Liste (Array) von Taxonomien verpassen. Darin
 
 Vorteile:
 
-- Taxonomien und Objekte sind sauber getrennt: Ein Objekt ist ein Objekt und wird beschrieben. Macht jemand eine Taxonomie und beschreibt darin dieses Objekt, so bleibt das eigentliche Objekt genau so bestehen, wie es ist. Der Taxonomist hat nur eine neue Taxonomie geschaffen, keine neuen Objekte
-- Für Synonyme muss kein neues Objekt geschaffen werden.<br>
+- Taxonomien und Objekte sind sauber getrennt: 
+  - Ein Objekt ist ein Objekt und wird unabhängig von Taxonomischen Betrachtungen beschrieben
+  - Erstellt jemand eine Taxonomie und beschreibt darin dieses Objekt, so bleibt das eigentliche Objekt genau so bestehen, wie es ist. Der Taxonomist hat nur eine neue Taxonomie geschaffen, keine neuen Objekte. Diese Informationen sind konzeptionell vom Objekt völlig unabhängig. Weil sie aber fast immer gemeinsam mit dem Objekt abgefragt werden, werden sie in die Eigenschaft "Taxonomien" eingefügt
+- Für Synonyme muss kein neues Objekt geschaffen werden: Es ist dasselbe Objekt, einfach taxonomisch beschrieben<br>
   Das ist besonders praktisch, wenn z.B. der nächste Index der Flora publiziert wird > einfach im bestehenden Objekt den SISF-Index 3 ergänzen. Sonst: Neues Objekt schaffen. Hm. Wo sollen jetzt die Datensammlungen dran hängen? Alle zügeln? Alle kopieren? Am alten Ort belassen und über die Beziehung managen? Das ist alles nicht schön oder aufwändig. Am besten ist wohl die letzte Variante
 - Objekte haben automatisch alle Eigenschaften, welche mit Bezug auf andere Taxonomien erhoben wurden. Kein Aufwand in Exporten, Schnittstellen und der Benutzeroberfläche!
 - Das Datenmodell ist einheitlicher und einfacher - eleganter
