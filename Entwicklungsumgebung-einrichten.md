@@ -1,11 +1,11 @@
 # 1. Benötigte Software installieren
 
-## couchdb installieren
+## couchdb
 1. Installieren: auf [http://couchdb.apache.org](http://couchdb.apache.org) die passende Version holen und lokal installieren
 1. Administrationsoberfläche öffnen (futon): [http://127.0.0.1:5984/_utils](http://127.0.0.1:5984/_utils)
 1. Benutzer mit Admin-Rechten erstellen: Den Link unten rechts dafür verwenden
 
-## couchapp installieren
+## couchapp
 
 [hier](https://github.com/couchapp/couchapp) die passende Version holen und gemäss Anleitung installieren.
 
