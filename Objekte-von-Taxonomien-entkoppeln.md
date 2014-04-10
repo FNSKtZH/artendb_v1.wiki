@@ -1,4 +1,4 @@
-Das hier ist nur für mich und etwaige Spezialisten aus den Artdatenzentren gedacht. Vorläufig ist es erst eine Idee.
+Das hier ist nur für [mich](mailto:alex@gabriel-software.ch) und etwaige Spezialisten aus den Artdatenzentren gedacht. Vorläufig ist es erst eine Idee.
 
 ##Ausgangslage
 
