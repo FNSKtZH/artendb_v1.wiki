@@ -37,6 +37,8 @@ Diese Dateien:
 oder, damit die Anwendung nach jeder Änderung automatisch aktualisiert wird: ```couchapp autopush artendb http://benutzer:passwort@127.0.0.1:5984/artendb```
 1. Anwendung im Browser öffnen: [http://127.0.0.1:5984/artendb/_design/artendb/index.html](http://127.0.0.1:5984/artendb/_design/artendb/index.html)
 
+Achtung: Wenn ArtenDb neu installiert wurde oder ein View verändert wurde, baut CouchDb alle Indizes neu auf. Das dauert ca. 15 Minuten. Solange reagiert ArtenDb nicht. 
+
 # 5. arteigenschaften.ch aktualisieren
 ```couchapp push artendb http://benutzer:passwort@146.185.175.198:5984/artendb```
 
