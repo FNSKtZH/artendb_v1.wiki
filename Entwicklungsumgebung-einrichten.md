@@ -42,4 +42,6 @@ Achtung: Wenn ArtenDb neu installiert wurde oder ein View verändert wurde, baut
 # 5. arteigenschaften.ch aktualisieren
 ```couchapp push artendb http://benutzer:passwort@146.185.175.198:5984/artendb```
 
+Neurechnung der Indizes provozieren.
+
 Benutzer und Passwort bei FNS erfragen
