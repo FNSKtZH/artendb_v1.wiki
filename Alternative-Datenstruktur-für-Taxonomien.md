@@ -114,34 +114,34 @@ Taxonomien definieren ihre **Hierarchie** über das Feld "Parent":
 **Import von DS/BS**: Es ändert sich nichts: DS und BS werden wie bisher als Objekte in die Arrays von "Datensammlungen" bzw. "Beziehungssammlungen" bestehender Objekte eingefügt.
 
 **Import von Taxonomien**:
-- Zuerst allfällige fehlende Objekte importieren
+- Zuerst allfällige fehlende Objekte erzeugen
 - Wichtig: Die Hierarchie muss vollständig vorliegen
   - Feld "Parent" muss immer eine GUID enthalten,
   - diese muss in arteigenschaften.ch existieren,
-  - und für diesen Parent muss im Import ein die Taxonomie beschreibender Datensatz existieren
-  - "Parent" = GUID heisst: Das ist die Beschreibung der Taxonomie
-- dann Taxonomien gleich wie DS importieren.
+  - und für diesen Parent muss in den Importdaten ein Datensatz existieren
+  - "Parent" = GUID des eigenen Objekts heisst: Das ist die Beschreibung der Taxonomie (die oberste Stufe der Hierarchie)
+- dann Taxonomien gleich wie DS importieren
 
-**Import von Objekten** (neu):
-- einzige Bedingung: GUID
-- allfällige Informationen kommen danach als Taxonomie, BS oder DS
+**Objekte importieren/erzeugen** (neu):
+- Einzige Bedingung: GUID
+- Allfällige Informationen kommen danach als Taxonomie, BS oder DS
 - ArtenDb erstellt intern die gewünschte Anzahl Objekte
-- der Benutzer erhält die GUID's als Download
-- er kann danach die entsprechende Taxonomie importieren
+- Der Benutzer erhält die GUID's als Download
+- Er kann danach die entsprechende Taxonomie importieren
 
 **Exportieren**:
 - Gruppe entfällt. Zuerst werden Taxonomien gewählt
-- daraus wird die Liste der Felder generiert und "filtern" plus "Eigenschaften wählen" angeboten
+- Daraus wird die Liste der Felder generiert und "filtern" plus "Eigenschaften wählen" angeboten
 - In den Eigenschaften wird der Abschnitt "Taxonomien" gleich dargestellt wie "Datensammlungen"
 
-**Taxonomische Beziehungen**: behalten: nötig für Taxonomien, die nicht nur akzeptierte Arten enthalten.
+**Taxonomische Beziehungen**: Funktionalität behalten. Sie wird weiterhin benötigt für Taxonomien, die auch nicht akzeptierte Arten enthalten.
 
 ###Vorgehen
 
 - lokal Projekt für Datenumwandlung erstellen:
 	- fehlende Objekte erstellen:
 		- jedes Objekt laden
-		- wenn docs mit den benötigten Hierarchiestufen noch nicht existieren, schaffen
+		- wenn Dokumente mit den benötigten Hierarchiestufen noch nicht existieren, neu schaffen
 			- Datensammlung beschreiben
 			- "Daten": Felder der höheren Hierarchiestufen plus "Name" = Bezeichnung der zu schaffenden Hierarchiestufe
 			- "Typ": "Hierarchiestufe"
