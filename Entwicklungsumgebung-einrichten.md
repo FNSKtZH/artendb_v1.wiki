@@ -9,7 +9,7 @@
 
 [Hier](https://github.com/couchapp/couchapp) die passende Version holen und gemäss Anleitung installieren.
 
-#2. arteigenschaften.ch lokal synchronisieren
+#2. Daten von arteigenschaften.ch lokal synchronisieren
 
 1. Datenbank "artendb" erstellen: In [futon](http://127.0.0.1:5984/_utils) "create database" klicken
 1. arteigenschaften.ch lokal synchronisieren: 
