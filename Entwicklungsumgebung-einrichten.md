@@ -16,10 +16,10 @@
 1. Remote database ist: "http://arteigenschaften.ch/artendb", local database ist "artendb"
 1. "Replicate" klicken und warten
 
-# 2. Projekt klonen
+#3. Projekt klonen
 1. [Diese github repo](https://github.com/FNSKtZH/artendb) lokal klonen (z.B. klicken auf: "Clone in Desktop")
 
-# 3. Entwickeln
+#4. Entwickeln
 
 Diese Dateien:
 * /vendor/couchapp/_attachments/artendb.js (Code)
@@ -30,7 +30,7 @@ Diese Dateien:
 
 ...mit dem eigenen Editor der Wahl öffnen und bearbeiten.
 
-# 4. Lokal testen
+#5. Lokal testen
 
 1. Anwendung in die Datenbank "artendb" pushen: ```couchapp push artendb http://benutzer:passwort@127.0.0.1:5984/artendb```<br>
 oder, damit die Anwendung nach jeder Änderung automatisch aktualisiert wird: ```couchapp autopush artendb http://benutzer:passwort@127.0.0.1:5984/artendb```
@@ -38,6 +38,6 @@ oder, damit die Anwendung nach jeder Änderung automatisch aktualisiert wird: ``
 
 Achtung: Wenn ArtenDb neu installiert oder ein View verändert wurde, baut CouchDb alle Indizes neu auf, sobald zum ersten mal ein view beansprucht wird. Das dauert ca. 15 Minuten. Solange reagiert ArtenDb nicht. 
 
-# 5. arteigenschaften.ch aktualisieren
+# 6. arteigenschaften.ch aktualisieren
 1. ```couchapp push artendb http://benutzer:passwort@146.185.175.198:5984/artendb```<br>Benutzer und Passwort: bei der FNS erfragen
 1. Neurechnung der Indizes provozieren, indem der Strukturbaum geöffnet wird
