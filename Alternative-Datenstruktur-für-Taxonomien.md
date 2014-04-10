@@ -2,7 +2,7 @@ Das hier ist nur für mich und etwaige Spezialisten aus den Artdatenzentren geda
 
 ##Ausgangslage
 
-In ArtenDb wird die Taxonomie eines Objekts heute so beschrieben (Beispiel von Thlaspi repens Maire):
+In ArtenDb wird die Taxonomie eines Objekts heute so beschrieben (Beispiele von Thlaspi repens Maire):
 ```javascript
 {
    "_id": "001B5F1F-93DB-473F-9B10-E38D577CF98C",
@@ -33,9 +33,11 @@ In ArtenDb wird die Taxonomie eines Objekts heute so beschrieben (Beispiel von T
 }
 ```
 
+Die Taxonomie ist eine Eigenschaft des Objekts. Daher kann ein Objekt (nur) eine Taxonomie haben.
+
 ##Idee
 
-Man könnte dem Dokument auch eine Liste (Array) von Taxonomien verpassen. Darin würden die Informationen aller Taxonomien aufgenommen, welche dieses Objekt beschreiben. Die Taxonomie sähe am Beispiel von Thlaspi repens Maire so aus:
+Man könnte dem Dokument auch eine Liste (Array) von Taxonomien verpassen. Darin würden die Informationen aller Taxonomien aufgenommen, welche dieses Objekt beschreiben. Die Taxonomie sähe beispielsweise so aus:
 ```javascript
 "Taxonomien": [
 	{
