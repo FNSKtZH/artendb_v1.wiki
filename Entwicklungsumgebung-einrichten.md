@@ -33,7 +33,7 @@ Diese Dateien:
 
 # 4. Lokal testen
 
-1. Anwendung in die Datenbank "artendb" pushen: ```couchapp push artendb http://benutzer:passwort@127.0.0.1:5984/artendb```
+1. Anwendung in die Datenbank "artendb" pushen: ```couchapp push artendb http://benutzer:passwort@127.0.0.1:5984/artendb```<br>
 oder, damit die Anwendung nach jeder Änderung automatisch aktualisiert wird: ```couchapp autopush artendb http://benutzer:passwort@127.0.0.1:5984/artendb```
 1. Anwendung im Browser öffnen: [http://127.0.0.1:5984/artendb/_design/artendb/index.html](http://127.0.0.1:5984/artendb/_design/artendb/index.html)
 
