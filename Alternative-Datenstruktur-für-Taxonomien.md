@@ -108,7 +108,7 @@ Wenn man **Gruppen** behalten will, kann man sie als Eigenschaft einer Taxonomie
 Taxonomien definieren ihre **Hierarchie** über das Feld "Parent":
 - So können Hierarchien gebaut werden, die auf beliebigen Stufen enden (Familie, Gattung, Art, Unterart...)
 - Es gibt automatisch Objekte jeder Stufe. Niemand muss mehr Gattungen und Familien als Art erfassen
-- Man kann ALLE Hierarchien importieren. Solange sie ein Feld "parent" und einen "Namen" haben. Sie brauchen keine anderen vordefinierten Felder
+- Man kann alle Hierarchien importieren. Solange sie ein Feld "parent" und einen "Namen" haben. Sie brauchen keine anderen vordefinierten Felder
 - Beschriftet wird eine Hierarchiestufe immer über ihr Feld "Name"
 
 **Import von DS/BS**: Es ändert sich nichts: DS und BS werden wie bisher als Objekte in die Arrays von "Datensammlungen" bzw. "Beziehungssammlungen" bestehender Objekte eingefügt.
