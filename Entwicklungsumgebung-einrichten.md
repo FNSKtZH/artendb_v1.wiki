@@ -7,7 +7,7 @@
 
 ## couchapp
 
-[hier](https://github.com/couchapp/couchapp) die passende Version holen und gemäss Anleitung installieren.
+[Hier](https://github.com/couchapp/couchapp) die passende Version holen und gemäss Anleitung installieren.
 
 #2. arteigenschaften.ch lokal synchronisieren
 
