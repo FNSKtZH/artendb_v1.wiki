@@ -156,13 +156,17 @@ Taxonomien definieren ihre **Hierarchie** über das Feld "Parent":
 - Anwendung anpassen
 - Import wiederholen
 
-###Was machen, wenn zwei Synonyme dieselbe Datensammlung haben?
+###Was machen, wenn zwei Synonyme dieselbe Datensammlung haben, mit unterschiedlicher Information?
 
- - Flora FnsBis: 4 von über 3000 Arten
- - Flora RL02: 3 Synonyme (von über 3000) haben unterschiedliche Informationen
- - Flora Witt: 3 von 915 mit unterschiedlichen Informationen
- - Flora Zw77: 1 von 3340 mit geringen Unterschieden
- - Flora Zw2010: 37 von 6400 mit unterschiedlichen Informationen
- - Moose: Synonym über akzeptierte Referenz. RL04: 2 von 1200
+Tja. Das kommt vor:
+
+ - "Flora FnsBis": 4 von über 3000 Arten
+ - "Flora RL02": 3 Synonyme (von über 3000)
+ - "Flora Witt": 3 von 915
+ - "Flora Zw77": 1 von 3340 (mit geringen Unterschieden)
+ - "Flora Zw2010": 37 von 6400
+ - "Moose": Synonym über akzeptierte Referenz. "RL04": 2 von 1200
+
+Würde man nun die Objekte von nicht akzeptierten Arten auflösen und ihre Informationen der aktzeptierten Art anfügen, gäbe es (unverständliche aber) schwierige Entscheidungen zu fällen.
 
 Lösung: Die von SISF Index 2 geschaffenen, "virtuellen" Objekte (virtuell, da es nicht wirklich andere Objekte sind, sondern dieselben aber in einer anderen Taxonomie beschrieben) in der Datenbank als eigene Objekte belassen. Diese Lösung ist richtig, weil der SISF Index 2 nicht verändert werden sollte (und wir nicht zuständig sind). 
