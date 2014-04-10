@@ -1,5 +1,38 @@
 Das hier ist nur für mich und etwaige Spezialisten aus den Artdatenzentren gedacht. Vorläufig ist es erst eine Idee.
 
+##Ausgangslage
+
+In ArtenDb wird die Taxonomie eines Objekts heute so beschrieben (Beispiel von Thlaspi repens Maire):
+```javascript
+{
+   "_id": "001B5F1F-93DB-473F-9B10-E38D577CF98C",
+   "_rev": "10-16028ee9470aafea63418b82611f7727",
+   "Gruppe": "Flora",
+   "Typ": "Objekt",
+   "Taxonomie": {
+       "Name": "SISF Index 2 (2005)",
+       "Beschreibung": "D. Aeschimann & C. Heitz: Synonymie-Index der Schweizer Flora (2005). Zweite Auflage. Eigenschaften von 7973 Pflanzenarten. Arten mit NR > 1000000 von der FNS provisorisch ergänzt",
+       "Datenstand": "2007.05.08",
+       "Link": "http://www.infoflora.ch/de/daten-beziehen/standard-artenliste.html",
+       "Daten": {
+           "Taxonomie ID": 419000,
+           "Familie": "Brassicaceae",
+           "Gattung": "Thlaspi",
+           "Art": "repens",
+           "Autor": "Maire",
+           "Artname": "Thlaspi repens Maire",
+           "Artname vollständig": "Thlaspi repens Maire",
+           "Status": "Synonym",
+           "Name Französisch": "Tabouret à feuilles rondes, Tabouret rampant",
+           "Name Italienisch": "Erba storna rotondifoglia",
+           "Referenzwerke": "Aeschimann, D. & H. M. Burdet (2005). Flore de la Suisse et des territoires limitrophes. Le Nouveau Binz. Ed. 3"
+       }
+   },
+   "Datensammlungen": [],
+   "Beziehungssammlungen": []
+}
+```
+
 ##Idee
 
 Man könnte dem Dokument auch eine Liste (Array) von Taxonomien verpassen. Darin würden die Informationen aller Taxonomien aufgenommen, welche dieses Objekt beschreiben. Die Taxonomie sähe am Beispiel von Thlaspi repens Maire so aus:
