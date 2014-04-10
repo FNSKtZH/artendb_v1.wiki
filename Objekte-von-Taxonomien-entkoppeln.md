@@ -72,7 +72,7 @@ Man könnte dem Dokument auch eine Liste (Array) von Taxonomien verpassen. Darin
 ]
 ```
 
-###Begründung
+###Vorteile
 
 - **Taxonomien und Objekte sind klar getrennt**: Heute kann ein Objekt (nur) genau einer Taxonomie zugewiesen werden. Daten- und Beziehungssammlungen haben daher heute immer einen (implizierten) Bezug zu einer Taxonomie. Mit dem Array haben Sie nur noch einen Bezug zum Objekt
 - **Ein Objekt ist ein Gegenstand**. Er kann beobachtet und beschrieben werden. In ArtenDb interessieren Arten, Lebensräume und verwandte Konzepte (z.B. Strukturen). Ein Objekt hat zunächst mal nichts mit Taxonomien zu tun. Es wird unabhängig von taxonomischen Betrachtungen beschrieben (auch wenn taxonomische Zuweisungen mit den Eigenschaften des Objekts begründet werden)
