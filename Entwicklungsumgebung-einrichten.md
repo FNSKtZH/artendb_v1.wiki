@@ -9,13 +9,12 @@
 
 [Hier](https://github.com/couchapp/couchapp) die passende Version holen und gemäss Anleitung installieren.
 
-#2. Daten von arteigenschaften.ch lokal synchronisieren
+#2. Daten von arteigenschaften.ch lokal replizieren
 
 1. Datenbank "artendb" erstellen: In [futon](http://127.0.0.1:5984/_utils) "create database" klicken
-1. arteigenschaften.ch lokal synchronisieren: 
-  1. In [futon](http://127.0.0.1:5984/_utils) rechts aussen "Replicator" klicken
-  1. Remote database ist: "http://arteigenschaften.ch/artendb", local database ist "artendb"
-  1. "Replicate" klicken und warten
+1. In [futon](http://127.0.0.1:5984/_utils) rechts aussen "Replicator" klicken
+1. Remote database ist: "http://arteigenschaften.ch/artendb", local database ist "artendb"
+1. "Replicate" klicken und warten
 
 # 2. Projekt klonen
 1. [Diese github repo](https://github.com/FNSKtZH/artendb) lokal klonen (z.B. klicken auf: "Clone in Desktop")
