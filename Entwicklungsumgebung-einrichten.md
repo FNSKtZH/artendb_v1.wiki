@@ -22,11 +22,11 @@
 #4. Entwickeln
 
 Diese Dateien:
-* /vendor/couchapp/_attachments/artendb.js (Code)
-* /_attachments/index.html (html, event-code)
-* /_attachments/style/artendb.css (CSS)
-* /lists (JS-Code, der Daten auf dem Server manipuliert)
-* /views (JS-Code um Indizes aufzubauen)
+* `/vendor/couchapp/_attachments/artendb.js` (Code)
+* `/_attachments/index.html` (html, event-code)
+* `/_attachments/style/artendb.css` (CSS)
+* `/lists` (JS-Code, der Daten auf dem Server manipuliert)
+* `/views` (JS-Code um Indizes aufzubauen)
 
 ...mit dem eigenen Editor der Wahl öffnen und bearbeiten.
 
