@@ -186,7 +186,7 @@ Taxonomien definieren ihre **Hierarchie** über das Feld "Parent":
 		- Taxonomie ausschneiden 
 		- wenn nötig seine Eigenschaften anpassen
 			- "Name" ergänzen
-		- als Arrayobjekt einfügen
+		- in den Array "Taxonomien" einfügen
 		- Objekt speichern
 - Anwendung anpassen
 - Import wiederholen
@@ -202,6 +202,6 @@ Tja. Das kommt vor:
  - "Flora Zw2010": 37 von 6400
  - "Moose": Synonym über akzeptierte Referenz. "RL04": 2 von 1200
 
-Würde man nun die Objekte von nicht akzeptierten Arten auflösen und ihre Informationen der aktzeptierten Art anfügen, gäbe es (unverständliche aber) schwierige Entscheidungen zu fällen.
+Würde man nun die Objekte von nicht akzeptierten Arten auflösen und ihre Informationen der akzeptierten Art anfügen, gäbe es (unverständliche aber) schwierige Entscheidungen zu fällen.
 
-Lösung: Die von SISF Index 2 geschaffenen, "virtuellen" Objekte (virtuell, da es nicht wirklich andere Objekte sind, sondern dieselben aber in einer anderen Taxonomie beschrieben) in der Datenbank als eigene Objekte belassen. Diese Lösung ist richtig, weil der SISF Index 2 nicht verändert werden sollte (und wir nicht zuständig sind). 
+Lösung: Die von SISF Index 2 geschaffenen Objekte, welche nicht akzeptierte Arten beschreiben, werden am besten in der Datenbank belassen. Diese drängt sich auch deshalb auf, weil der SISF Index 2 nicht verändert werden sollte und wir nicht zuständig sind. 
