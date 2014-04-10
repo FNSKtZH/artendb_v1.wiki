@@ -33,7 +33,7 @@ In ArtenDb wird die Taxonomie eines Objekts heute so beschrieben (Beispiele von 
 }
 ```
 
-Die Taxonomie ist eine Eigenschaft des Objekts. Daher kann ein Objekt (nur) eine Taxonomie haben.
+Die Taxonomie ist eine Eigenschaft des Objekts. Daher kann ein Objekt (nur) eine Taxonomie haben. Es ist an sie gekoppelt.
 
 ##Idee
 
