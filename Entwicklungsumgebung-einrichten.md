@@ -9,7 +9,7 @@
 
 [Hier](https://github.com/couchapp/couchapp) die passende Version holen und gemäss Anleitung installieren.
 
-#2. Daten von arteigenschaften.ch lokal replizieren
+#2. Daten klonen
 
 1. Datenbank "artendb" erstellen: In [futon](http://127.0.0.1:5984/_utils) "create database" klicken
 1. In [futon](http://127.0.0.1:5984/_utils) rechts aussen "Replicator" klicken
