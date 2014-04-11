@@ -74,25 +74,23 @@ Man könnte dem Dokument auch eine Liste (Array) von Taxonomien verpassen. Darin
 
 ###Vorteile
 
-**Taxonomien und Objekte sind klar getrennt**: Heute kann ein Objekt (nur) genau einer Taxonomie zugewiesen werden. Daten- und Beziehungssammlungen haben daher heute immer einen (implizierten) Bezug zu einer Taxonomie. Mit dem Array haben Sie nur noch einen Bezug zum Objekt.
+- **Taxonomien und Objekte sind klar getrennt**: Heute kann ein Objekt (nur) genau einer Taxonomie zugewiesen werden. Daten- und Beziehungssammlungen haben daher heute immer einen (implizierten) Bezug zu einer Taxonomie. Mit dem Array haben Sie nur noch einen Bezug zum Objekt
 
-**Ein Objekt ist ein Gegenstand**. Er kann beobachtet und beschrieben werden. In ArtenDb interessieren Arten, Lebensräume und verwandte Konzepte (z.B. Strukturen). Ein Objekt hat zunächst mal nichts mit Taxonomien zu tun. Es wird unabhängig von taxonomischen Betrachtungen beschrieben (auch wenn taxonomische Zuweisungen mit den Eigenschaften des Objekts begründet werden).
+- **Ein Objekt ist ein Gegenstand**. Er kann beobachtet und beschrieben werden. In ArtenDb interessieren Arten, Lebensräume und verwandte Konzepte (z.B. Strukturen). Ein Objekt hat zunächst mal nichts mit Taxonomien zu tun. Es wird unabhängig von taxonomischen Betrachtungen beschrieben (auch wenn taxonomische Zuweisungen mit den Eigenschaften des Objekts begründet werden)
 
-**Eine Taxonomie ist ein Konzept**. Eine Sicht der Welt, bzw. der biologischen Systematik. Erstellt jemand eine Taxonomie und beschreibt darin ein Objekt, so bleibt das eigentliche Objekt genau so bestehen, wie es ist. Der Taxonomist hat ihm lediglich eine Rolle in seiner Sicht der Welt zugewiesen.
+- **Eine Taxonomie ist ein Konzept**. Eine Sicht der Welt, bzw. der biologischen Systematik. Erstellt jemand eine Taxonomie und beschreibt darin ein Objekt, so bleibt das eigentliche Objekt genau so bestehen, wie es ist. Der Taxonomist hat ihm lediglich eine Rolle in seiner Sicht der Welt zugewiesen<br>Diese Informationen sind konzeptionell vom Objekt unabhängig und könnten somit auch getrennt gespeichert werden - mit einem Verweis über die GUID des Objekts. Weil sie aber fast immer gemeinsam mit dem Objekt abgefragt werden, werden sie im Objekt in die Eigenschaft "Taxonomien" eingefügt.
 
-Diese Informationen sind konzeptionell vom Objekt unabhängig und könnten somit auch getrennt gespeichert werden - mit einem Verweis über die GUID des Objekts. Weil sie aber fast immer gemeinsam mit dem Objekt abgefragt werden, werden sie im Objekt in die Eigenschaft "Taxonomien" eingefügt.
-
-Eine Taxonomie muss Arten aus anderen Taxonomien nicht (mehr) beschreiben:
-- Beispielsweise enthält der SISF Index 2 auch nicht anerkannte Arten. Das wäre mit dieser Methodik nicht nötig: Bei der entsprechenden Art würde einfach die andere Taxonomie erfasst, inklusive des darin verwendeten Namens bzw. der allenfalls nur leicht abweichenden Schreibweise
-- Entsprechend muss für Synonyme auch kein neues Objekt geschaffen werden: Es ist dasselbe Objekt, einfach taxonomisch beschrieben.
+- Eine Taxonomie muss Arten aus anderen Taxonomien nicht (mehr) beschreiben:
+  - Beispielsweise enthält der SISF Index 2 auch nicht anerkannte Arten. Das wäre mit dieser Methodik nicht nötig: Bei der entsprechenden Art würde einfach die andere Taxonomie erfasst, inklusive des darin verwendeten Namens bzw. der allenfalls nur leicht abweichenden Schreibweise
+  - Entsprechend muss für Synonyme auch kein neues Objekt geschaffen werden: Es ist dasselbe Objekt, einfach taxonomisch beschrieben.
 
   > Das ist besonders praktisch, wenn z.B. der nächste Index der Flora publiziert wird<br>> einfach im bestehenden Objekt unter "Taxonomien" den SISF-Index 3 ergänzen<br>Sonst: Neues Objekt schaffen. Hm. Wo sollen jetzt die Datensammlungen dran hängen? Alle zügeln? Kopieren? Am alten Ort belassen und über die Beziehung managen? Das ist alles nicht schön oder aufwändig
 
-Neben "synonym" sind bestimmt weitere taxonomische Beziehungen denkbar. Z.B. kann eine Taxonomie prinzipiell Objekte in unterschiedliche Kategorien klassieren, deren Verhältnis zueinander ganz spezifisch definiert sind. Mit diesem Datenmodell kann wohl ziemlich alles beschrieben werden.
+- Neben "synonym" sind bestimmt weitere taxonomische Beziehungen denkbar. Z.B. kann eine Taxonomie prinzipiell Objekte in unterschiedliche Kategorien klassieren, deren Verhältnis zueinander ganz spezifisch definiert sind. Mit diesem Datenmodell kann wohl ziemlich alles beschrieben werden
 
-Objekte haben automatisch alle Eigenschaften, welche mit Bezug auf andere Taxonomien erhoben wurden. Kein Aufwand in Exporten, Schnittstellen und der Benutzeroberfläche!
+- Objekte haben automatisch alle Eigenschaften, welche mit Bezug auf andere Taxonomien erhoben wurden. Kein Aufwand in Exporten, Schnittstellen und der Benutzeroberfläche!
 
-Das Datenmodell ist einheitlicher und einfacher - eleganter.
+- Das Datenmodell ist einheitlicher und einfacher - eleganter
 
 ###Nachteile
 
@@ -133,7 +131,7 @@ Wenn man **Gruppen** behalten will, kann man sie als Eigenschaft einer Taxonomie
 **Strukturbaum**: Oberste Ebene könnte sein:
 
 ```
-"70'000 Objekte"
+70'000 Objekte
 - Taxonomie 1 (anzahl)
 	- taxonomieeigene Hierarchie nach parent
 - Taxonomie 2 (anzahl)
@@ -147,6 +145,8 @@ Taxonomien definieren ihre **Hierarchie** über das Feld "Parent":
 - Es gibt automatisch Objekte jeder Stufe. Niemand muss mehr Gattungen und Familien als Art erfassen
 - Man kann alle Hierarchien importieren. Solange sie ein Feld "parent" und einen "Namen" haben. Sie brauchen keine anderen vordefinierten Felder
 - Beschriftet wird eine Hierarchiestufe immer über ihr Feld "Name"
+
+### Funktionalitäten
 
 **Import von DS/BS**: Es ändert sich nichts: DS und BS werden wie bisher als Objekte in die Arrays von "Datensammlungen" bzw. "Beziehungssammlungen" bestehender Objekte eingefügt.
 
