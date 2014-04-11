@@ -103,9 +103,8 @@ Das Datenmodell ist einheitlicher und einfacher - eleganter.
 ##Realisierung
 
 ###Darstellung im Datensatz
-- Taxonomien werden gleich wie die bisherige angezeigt
-- Einfach potentiell mehrere
-- Die Standardtaxonomie wird zuoberst angezeigt
+- Taxonomien werden gleich wie die bisherige angezeigt. Einfach potentiell mehrere
+- Die Standardtaxonomie (wenn man denn eine definiert) wird zuoberst angezeigt
 
 ###Darstellung im Baum
 
