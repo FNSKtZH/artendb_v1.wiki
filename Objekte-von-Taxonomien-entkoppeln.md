@@ -98,7 +98,7 @@ Das Datenmodell ist einheitlicher und einfacher - eleganter.
 
 - Die Daten müssen strukturell umgebaut werden (ist aber wenig aufwändig)
 - Die Anwendung muss aufwändig umgebaut werden
-- LR bearbeiten: Schaltflächen müssen vom Abschnitt Taxonomie in das Objekt verschoben werden (oder in den Strukturbaum)
+- Lebensräume bearbeiten: Schaltflächen müssen vom Abschnitt Taxonomie in das Objekt verschoben werden (oder in den Strukturbaum)
 
 ##Realisierung
 
