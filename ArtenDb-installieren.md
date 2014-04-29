@@ -87,7 +87,7 @@ Datei speichern mit `ctrl+x` und einen passenden Namen vergeben, z.B. `redirect_
 * in futon "configuration" wählen
 * in section "httpd" "enable_cors" "true" setzen
 * zuunterst: "Add a new section" wählen
-* "section" = "cors", "option" = "origins", "value" = "http://localhost, https://localhost, http://artbeobachtungen.ch, https://artbeobachtungen.ch" bzw. alle Domains auflisten, die Zugreifen können sollten. Möglich wäre auch die wildcard "*"
+* "section" = "cors", "option" = "origins", "value" = "*"
 
 ### 2.2.5 Monitoring einrichten
 
