@@ -4,7 +4,7 @@
 
 Um ArtenDb zu betreiben wird benötigt:
 
-* CouchDb
+* [CouchDb](http://couchdb.apache.org)
 
 Richtig, das ist alles!
 
