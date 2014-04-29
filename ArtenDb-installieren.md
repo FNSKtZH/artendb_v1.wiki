@@ -84,7 +84,7 @@ Datei speichern mit `ctrl+x` und einen passenden Namen vergeben, z.B. `redirect_
 
 ### 2.2.4 Cross-Domain-Zugriff von Sites ermöglichen, welche Daten beziehen wollen
 
-* in futon configuration wählen
+* in futon "configuration" wählen
 * in section "httpd" "enable_cors" "true" setzen
 * zuunterst: "Add a new section" wählen
 * "section" = "cors", "option" = "origins", "value" = "http://localhost, https://localhost, http://artbeobachtungen.ch, https://artbeobachtungen.ch" bzw. alle Domains auflisten, die Zugreifen können sollten. Möglich wäre auch die wildcard "*"
