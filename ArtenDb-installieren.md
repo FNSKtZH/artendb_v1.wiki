@@ -82,7 +82,14 @@ end script
 
 Datei speichern mit `ctrl+x` und einen passenden Namen vergeben, z.B. `redirect_80_5984.conf`.
 
-### 2.2.4 Monitoring einrichten
+### 2.2.4 Cross-Domain-Zugriff von Sites ermöglichen, welche Daten beziehen wollen
+
+* in futon configuration wählen
+* in section "httpd" "enable_cors" "true" setzen
+* zuunterst: "Add a new section" wählen
+* "section" = "cors", "option" = "origins", "value" = "http://localhost, https://localhost, http://artbeobachtungen.ch, https://artbeobachtungen.ch" bzw. alle Domains auflisten, die Zugreifen können sollten. Möglich wäre auch die wildcard "*"
+
+### 2.2.5 Monitoring einrichten
 
 Ziele: 
 * Der Admin wird sofort benachrichtigt, wenn artbeobachtungen.ch nicht erreichbar sein sollte
