@@ -51,7 +51,7 @@ Diese Dateien:
 
 Danach in der Befehlszeile in den Projektordner wechseln:
 ```
-cd apflora
+cd artendb
 ```
 
 .css- und .js-files concatenaten und minifien:
