@@ -9,6 +9,25 @@
 
 [Hier](https://github.com/couchapp/couchapp) die passende Version holen und gemäss Anleitung installieren.
 
+## 1.3 gulp
+
+[Gulp](http://gulpjs.com) global installieren (windows powershell verwenden):
+```
+npm install gulp -g
+```
+
+In den Projektordner wechseln:
+```
+cd artendb
+```
+
+Benötigte plugins installieren:
+```
+npm install gulp-autoprefixer gulp-minify-css gulp-concat gulp-uglify gulp-notify --save-dev
+```
+
+Windows-Benutzer müssen auch [Growl](http://www.growlforwindows.com/gfw/default.aspx) installieren, damit gulp-notify's Meldungen funktionieren.
+
 #2. Daten klonen
 
 1. Datenbank "artendb" erstellen: In [futon](http://127.0.0.1:5984/_utils) "create database" klicken
@@ -29,6 +48,16 @@ Diese Dateien:
 * `/views` (JS-Code um Indizes aufzubauen)
 
 ...mit dem eigenen Editor der Wahl öffnen und bearbeiten.
+
+Danach in der Befehlszeile in den Projektordner wechseln:
+```
+cd apflora
+```
+
+.css- und .js-files concatenaten und minifien:
+```
+gulp
+```
 
 #5. Lokal testen
 
