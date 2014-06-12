@@ -146,7 +146,7 @@ Taxonomien definieren ihre **Hierarchie** über das Feld "Parent":
 - So können Hierarchien gebaut werden, die auf beliebigen Stufen enden (Familie, Gattung, Art, Unterart...)
 - Es gibt automatisch Objekte jeder Stufe. Niemand muss mehr Gattungen und Familien als Art erfassen
 - Man kann alle Hierarchien importieren. Solange sie ein Feld "parent" und einen "Namen" haben. Sie brauchen keine anderen vordefinierten Felder
-- Beschriftet wird eine Hierarchiestufe immer über ihr Feld "Name"
+- Beschriftet wird eine Hierarchiestufe immer über ihr Feld "Namen"
 
 ### Funktionalitäten
 
@@ -155,8 +155,8 @@ Taxonomien definieren ihre **Hierarchie** über das Feld "Parent":
 **Import von Taxonomien**:
 - Zuerst allfällige fehlende Objekte erzeugen
 - Wichtig: Die Hierarchie muss vollständig vorliegen
-  - Feld "Parent" muss immer eine GUID enthalten,
-  - diese muss in arteigenschaften.ch existieren,
+  - Feld "Parent" muss immer die GUID eines Objekts enthalten,
+  - dieses muss in arteigenschaften.ch existieren,
   - und für diesen Parent muss in den Importdaten ein Datensatz existieren
   - "Parent" = GUID des eigenen Objekts heisst: Das ist die Beschreibung der Taxonomie (die oberste Stufe der Hierarchie)
 - dann Taxonomien gleich wie DS importieren
