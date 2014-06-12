@@ -14,7 +14,7 @@ In ArtenDb wird die Taxonomie eines Objekts heute so beschrieben (Beispiele von 
        "Beschreibung": "D. Aeschimann & C. Heitz: Synonymie-Index der Schweizer Flora (2005). Zweite Auflage. Eigenschaften von 7973 Pflanzenarten. Arten mit NR > 1000000 von der FNS provisorisch ergänzt",
        "Datenstand": "2007.05.08",
        "Link": "http://www.infoflora.ch/de/daten-beziehen/standard-artenliste.html",
-       "Daten": {
+       "Eigenschaften": {
            "Taxonomie ID": 419000,
            "Familie": "Brassicaceae",
            "Gattung": "Thlaspi",
@@ -28,7 +28,7 @@ In ArtenDb wird die Taxonomie eines Objekts heute so beschrieben (Beispiele von 
            "Referenzwerke": "Aeschimann, D. & H. M. Burdet (2005). Flore de la Suisse et des territoires limitrophes. Le Nouveau Binz. Ed. 3"
        }
    },
-   "Datensammlungen": [],
+   "Eigenschaftensammlungen": [],
    "Beziehungssammlungen": []
 }
 ```
@@ -45,7 +45,7 @@ Man könnte dem Dokument auch eine Liste (Array) von Taxonomien verpassen. Darin
 		"Beschreibung": "D. Aeschimann & C. Heitz: Synonymie-Index der Schweizer Flora (2005). Zweite Auflage. Eigenschaften von 7973 Pflanzenarten. Arten mit NR > 1000000 von der FNS provisorisch ergänzt",
 		"Datenstand": "2007.05.08",
 		"Link": "http://www.infoflora.ch/de/daten-beziehen/standard-artenliste.html",
-		"Daten": {
+		"Eigenschaften": {
 			"Taxonomie ID": 419000,
 			"Familie": "Brassicaceae",
 			"Gattung": "Thlaspi",
@@ -64,7 +64,7 @@ Man könnte dem Dokument auch eine Liste (Array) von Taxonomien verpassen. Darin
 		"Beschreibung": "Flore de la Suisse et des territoires limitrophes. Le Nouveau Binz. Ed. 3",
 		"Datenstand": "irgendwann",
 		"Link": "http://www.irgendwo.ch",
-		"Daten": {
+		"Eigenschaften": {
 			"Taxonomie ID": xxx,
 			"Artname vollständig": "xx",
 			"weitere Felder": "yy"
@@ -86,7 +86,7 @@ Man könnte dem Dokument auch eine Liste (Array) von Taxonomien verpassen. Darin
   - Beispielsweise enthält der SISF Index 2 auch nicht anerkannte Arten. Das wäre mit dieser Methodik nicht nötig: Bei der entsprechenden Art würde einfach die andere Taxonomie erfasst, inklusive des darin verwendeten Namens bzw. der allenfalls nur leicht abweichenden Schreibweise
   - Entsprechend muss für Synonyme auch kein neues Objekt geschaffen werden: Es ist dasselbe Objekt, einfach taxonomisch beschrieben.
 
-  > Das ist besonders praktisch, wenn z.B. der nächste Index der Flora publiziert wird<br>> einfach im bestehenden Objekt unter "Taxonomien" den SISF-Index 3 ergänzen<br>Sonst: Neues Objekt schaffen. Hm. Wo sollen jetzt die Datensammlungen dran hängen? Alle zügeln? Kopieren? Am alten Ort belassen und über die Beziehung managen? Das ist alles nicht schön oder aufwändig
+  > Das ist besonders praktisch, wenn z.B. der nächste Index der Flora publiziert wird<br>> einfach im bestehenden Objekt unter "Taxonomien" den SISF-Index 3 ergänzen<br>Sonst: Neues Objekt schaffen. Hm. Wo sollen jetzt die Eigenschaften- und Beziehungssammlungen dran hängen? Alle zügeln? Kopieren? Am alten Ort belassen und über die Beziehung managen? Das ist alles nicht schön oder aufwändig
 
 - Neben "synonym" sind bestimmt weitere taxonomische Beziehungen denkbar. Z.B. kann eine Taxonomie prinzipiell Objekte in unterschiedliche Kategorien klassieren, deren Verhältnis zueinander ganz spezifisch definiert sind. Mit diesem Datenmodell kann wohl ziemlich alles beschrieben werden
 
@@ -150,7 +150,7 @@ Taxonomien definieren ihre **Hierarchie** über das Feld "Parent":
 
 ### Funktionalitäten
 
-**Import von DS/BS**: Es ändert sich nichts: DS und BS werden wie bisher als Objekte in die Arrays von "Datensammlungen" bzw. "Beziehungssammlungen" bestehender Objekte eingefügt.
+**Import von Eigenschaftensammlung/Beziehungssammlung**: Es ändert sich nichts: Eigenschaftensammlung und Beziehungssammlung werden wie bisher als Objekte in die Arrays von "Eigenschaftensammlungen" bzw. "Beziehungssammlungen" bestehender Objekte eingefügt.
 
 **Import von Taxonomien**:
 - Zuerst allfällige fehlende Objekte erzeugen
@@ -159,11 +159,11 @@ Taxonomien definieren ihre **Hierarchie** über das Feld "Parent":
   - dieses muss in arteigenschaften.ch existieren,
   - und für diesen Parent muss in den Importdaten ein Datensatz existieren
   - "Parent" = GUID des eigenen Objekts heisst: Das ist die Beschreibung der Taxonomie (die oberste Stufe der Hierarchie)
-- dann Taxonomien gleich wie DS importieren
+- dann Taxonomien gleich wie Eigenschaftensammlung importieren
 
 **Objekte importieren/erzeugen** (neu):
 - Einzige Bedingung: GUID
-- Allfällige Informationen kommen danach als Taxonomie, BS oder DS
+- Allfällige Informationen kommen danach als Taxonomie, Beziehungssammlung oder Eigenschaftensammlung
 - ArtenDb erstellt intern die gewünschte Anzahl Objekte
 - Der Benutzer erhält die GUID's als Download
 - Er kann danach die entsprechende Taxonomie importieren
@@ -171,7 +171,7 @@ Taxonomien definieren ihre **Hierarchie** über das Feld "Parent":
 **Exportieren**:
 - Gruppe entfällt. Zuerst werden Taxonomien gewählt
 - Daraus wird die Liste der Felder generiert und "filtern" plus "Eigenschaften wählen" angeboten
-- In den Eigenschaften wird der Abschnitt "Taxonomien" gleich dargestellt wie "Datensammlungen"
+- In den Eigenschaften wird der Abschnitt "Taxonomien" gleich dargestellt wie "Eigenschaftensammlungen"
 
 **Taxonomische Beziehungen**: Funktionalität behalten. Sie wird weiterhin benötigt für Taxonomien, die auch nicht akzeptierte Arten enthalten.
 
