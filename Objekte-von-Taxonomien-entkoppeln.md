@@ -100,7 +100,8 @@ Man könnte dem Dokument auch eine Liste (Array) von Taxonomien verpassen. Darin
 
 - Die Daten müssen strukturell umgebaut werden (ist aber wenig aufwändig)
 - Die Anwendung muss aufwändig umgebaut werden
-- Lebensräume bearbeiten: Schaltflächen müssen vom Abschnitt Taxonomie in das Objekt verschoben werden (oder in den Strukturbaum)
+
+Technische Notiz: Lebensräume bearbeiten: Schaltflächen müssen vom Abschnitt Taxonomie in das Objekt verschoben werden (oder in den Strukturbaum)
 
 ##Realisierung
 
