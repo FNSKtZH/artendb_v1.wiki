@@ -74,7 +74,9 @@ Man könnte dem Dokument auch eine Liste (Array) von Taxonomien verpassen. Darin
 
 ###Vorteile
 
-- arteigenschaften.ch kann beliebig viele Taxonomien darstellen
+- arteigenschaften.ch kann **beliebig viele Taxonomien darstellen**
+
+- die Hierarchie ist nur noch abhängig vom Feld "Parent". **Die Taxonomen sind frei, ihre Taxonomie und deren Hierarchie nach ihrem Gusto zu beschreiben** 
 
 - **Taxonomien und Objekte sind klar getrennt**: Heute kann ein Objekt (nur) genau einer Taxonomie zugewiesen werden. Daten- und Beziehungssammlungen haben daher heute immer einen (implizierten) Bezug zu einer Taxonomie. Mit dem Array haben Sie nur noch einen Bezug zum Objekt
 
@@ -90,7 +92,7 @@ Man könnte dem Dokument auch eine Liste (Array) von Taxonomien verpassen. Darin
 
 - Neben "synonym" sind bestimmt weitere taxonomische Beziehungen denkbar. Z.B. kann eine Taxonomie prinzipiell Objekte in unterschiedliche Kategorien klassieren, deren Verhältnis zueinander ganz spezifisch definiert sind. Mit diesem Datenmodell kann wohl ziemlich alles beschrieben werden
 
-- Objekte haben automatisch alle Eigenschaften, welche mit Bezug auf andere Taxonomien erhoben wurden. Kein Aufwand in Exporten, Schnittstellen und der Benutzeroberfläche!
+- **Objekte haben automatisch alle Eigenschaften, welche mit Bezug auf andere Taxonomien erhoben wurden**. Kein Aufwand in Exporten, Schnittstellen und der Benutzeroberfläche!
 
 - Das Datenmodell ist einheitlicher und einfacher - eleganter
 
