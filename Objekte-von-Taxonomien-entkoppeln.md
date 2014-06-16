@@ -79,6 +79,7 @@ Man könnte dem Dokument auch eine Liste (Array) von Taxonomien verpassen. Darin
 - die Hierarchie ist nur noch abhängig vom Feld "Parent". **Die Taxonomen sind frei, ihre Taxonomie und deren Hierarchie nach ihrem Gusto zu beschreiben** 
 
 - **Taxonomien und Objekte sind klar getrennt**: Heute kann ein Objekt (nur) genau einer Taxonomie zugewiesen werden. Daten- und Beziehungssammlungen haben daher heute immer einen (implizierten) Bezug zu einer Taxonomie. Mit dem Array haben Sie nur noch einen Bezug zum Objekt
+    - das hat noch folgenden Vorteil: Änderungen von Taxonomien bei Arten wirken sich nicht auf Eigenschaften- oder Beziehungssammlungen aus. Wichtig, da künftig unterschiedliche Organisationen eigene Eigenschaften- und Beziehungssammlungen unterhalten. Wäre doch schade, wenn Info Flora den Index der Flora anpasst und damit unwissentlich Informationen von Kantonen in den Datenhimmel befördert - oder auch nur auf falsche Arten anwendet 
 
 - **Ein Objekt ist ein Gegenstand**. Er kann beobachtet und beschrieben werden. In ArtenDb interessieren Arten, Lebensräume und Ähnliches (z.B. Strukturen). Ein Objekt hat zunächst mal nichts mit Taxonomien zu tun. Es wird unabhängig von taxonomischen Betrachtungen beschrieben (auch wenn taxonomische Zuweisungen mit den Eigenschaften des Objekts begründet werden)
 
