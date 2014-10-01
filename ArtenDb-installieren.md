@@ -63,7 +63,7 @@ Wenn Probleme mit brute-force-Angriffen auftreten sollten, müssten noch entspre
 
 **Port 80 an Port 5984 weiterleiten**
 
-Die Couchapp ist auf Port 5984 erreichbar, artbeobachtungen.ch auf Port 80. Anfragen treffen daher in Port 80 ein und müssen auf den Port 5984 weitergeleitet werden. Manuel geht das so:
+Die Couchapp ist auf Port 5984 erreichbar, arteigenschaften.ch auf Port 80. Anfragen treffen daher in Port 80 ein und müssen auf den Port 5984 weitergeleitet werden. Manuel geht das so:
 
 ```sudo iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to-ports 5984```
 
@@ -112,7 +112,7 @@ ArtenDb wird am einfachsten von einer existierenden Installation repliziert. Rep
 1. Mit "Create database" eine neue Datenbank namens "artendb" erstellen
 1. Vorhandene ArtenDb replizieren. Beispiel: Die DB von arteigenschaften.ch
   1. Mit dem entsprechenden Menüpunkt bzw. [http://127.0.0.1:5984/_utils/replicator.html](http://127.0.0.1:5984/_utils/replicator.html)
-  1. Links bei "remote database" die URL im Web einfügen: http://barbalex:dLhdMg12@arteigenschaften.ch/artendb
+  1. Links bei "remote database" die URL im Web einfügen: http://user:password@arteigenschaften.ch/artendb
   1. Rechts bei "local database" "artendb" schreiben
   1. Auf "replicate" klicken
   1. Warten, bis ArtenDb repliziert wurde. Das dauert ein paar Minuten
