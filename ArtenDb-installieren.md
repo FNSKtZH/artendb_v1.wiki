@@ -107,7 +107,7 @@ Momentan wird dazu [monitis.com](monitis.com) verwendet. Vorgehen:
 1. Auf [monitis.com](monitis.com) ein Konto eröffnen
 1. Im dashboard einen uptime monitor für http einrichten für http://arteigenschaften.ch
 1. Auf dem Webserver den agent downloaden. Z.b. `cd /root` > `wget http://dashboard.monitis.com/downloader/monitis-agent-linux-64bit.tar.gz` (das ist der agent für die bezahlte Version - bei der gratis-Version lautet die url "http://dashboard.monitor.us/downloader/monitorus-agent-linux-64bit.tar.gz")
-1. Den Agenten installieren und sicherstellen, dass er bei jedem reboot des Servers neu gestartet wird, nach [dieser Anleitung](http://www.monitissupport.com/internal-monitoring/installing-agents/install-linux-agent/)
+1. Den Agenten installieren und sicherstellen, dass er bei jedem reboot des Servers neu gestartet wird, nach [dieser Anleitung](http://www.monitis.com/support/server-device-monitoring/install-linux-agent/)
 1. In dashboard.monitis.com einen cpu-Monitor ergänzen
 
 # 3. ArtenDb installieren
