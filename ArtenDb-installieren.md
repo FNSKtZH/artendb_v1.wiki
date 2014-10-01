@@ -62,7 +62,7 @@ Ev. weitergehende Sicherheit gewährleisten, nach [dieser](https://www.digitaloc
 * in Sektion [httpd]: `port = 5984`
 * in Sektion [httpd]: `bind_address = 0.0.0.0`
 * in Sektion [vhosts]: `arteigenschaften.ch = /artendb/_design/artendb/_rewrite`
-* in Sektion [vhosts], darunter: `www.arteigenschaften.ch = /artendb/_design/artendb/_rewrite`
+* in Sektion [vhosts], darunter: `www.arteigenschaften.ch = /artendb/_design/artendb/_rewrite` und `arteigenschaften.ch = /artendb/_design/artendb/_rewrite`
 * in Sektion [admins]: den admin-User ergänzen
 * Änderungen anwenden: `sudo service couchdb restart`
 
