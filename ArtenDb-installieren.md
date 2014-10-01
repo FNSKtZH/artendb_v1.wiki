@@ -42,14 +42,21 @@ Das scheint bisher vollkommen adäquat.
 Alternativ kann auf Ubuntu 12.04 (64-bit) CouchDb 1.5 [nach dieser Anleitung](https://launchpad.net/~couchdb/+archive/stable) installiert werden.
 
 ### 2.2.2 Sicherheit gewährleisten
-Nach [dieser](https://www.digitalocean.com/community/articles/initial-server-setup-with-ubuntu-12-04) Anleitung:
+Nach [dieser](https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-14-04) Anleitung:
 
 * Neues, starkes root-Passwort vergeben
 * Neuen User mit root-Privilegien erzeugen
 * Zugriff als root von aussen sperren
 * SSH-Port: Statt 22 einen eigenen wählen
 
-Wenn Probleme mit brute-force-Angriffen auftreten sollten, müssten noch entsprechende Vorkehrungen getroffen werden.
+Firewall installieren und konfigurieren:
+* Nach [dieser](https://www.digitalocean.com/community/tutorials/how-to-setup-a-firewall-with-ufw-on-an-ubuntu-and-debian-cloud-server) Anleitung
+* den SSH-Port freigeben
+* den Port 5984 freigeben, den CouchDB benutzt
+
+fail2ban installieren [(Anleitung)](https://www.digitalocean.com/community/tutorials/how-to-protect-ssh-with-fail2ban-on-ubuntu-12-04).
+
+Ev. weitergehende Sicherheit gewährleisten, nach [dieser](https://www.digitalocean.com/community/tutorials/an-introduction-to-securing-your-linux-vps) Anleitung.
 
 ### 2.2.3 Konfigurieren
 **local.ini**
