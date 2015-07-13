@@ -16,7 +16,7 @@ Lokal wird ein moderner Browser vorausgesetzt: aktuelle Versionen von Chrome, Fi
 
 ## 1.2 Hardware
 
-ArtenDb läuft momentan auf [www.digitalocean.com](www.digitalocean.com) in Amsterdam auf einem Droplet (virtuellen Server) mit diesen Werten:
+ArtenDb läuft momentan auf [www.digitalocean.com](www.digitalocean.com) in Frankfurt auf einem Droplet (virtuellen Server) mit diesen Werten:
 
 * 1 CPU
 * 1 GB RAM 
