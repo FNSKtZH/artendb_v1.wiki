@@ -130,7 +130,7 @@ Um in der lokalen Version neu importierte Daten in die Webversion zu replizieren
 
 Sollte in der Zwischenzeit auf dem Zielcomputer jemand anders am selben Datensatz etwas geändert haben, wird Ihre Änderung ignoriert und nach Abschluss der Replikation eine entsprechende Meldung angezeigt. Sie müssen dann zuerst vom Zielcomputer zu ihrem replizieren, den Datensatz anpassen und wieder auf den Zielcomputer replizieren.
 
-**Achtung**: Replikationen werden von der Firewall des Kantons Zürich geblockt. Hier zwei Ansätze, um damit umzugehen:
+**Achtung (nur für Nutzer innerhalb der Verwaltung des Kantons Zürich)**: Replikationen werden von der Firewall des Kantons Zürich geblockt. Hier zwei Ansätze, um damit umzugehen:
 
 1. Manuelle Installation mit den Programmen [curl](http://curl.haxx.se) und [couchapp](https://github.com/couchapp/couchapp) anhand einer zuvor ausserhalb der kantonalen Firewall erzeugten Kopie der CouchApp. Um die Webversion mit lokal erzeugten Daten zu aktualisieren, müsste die lokale Version mit derselben Methode auf einem Computer ausserhalb der Firewall kopiert und die Daten anschliessend mit arteigenschaften.ch repliziert werden
 1. Einen Server einrichten, der durch das Intranet UND das Internet erreichbar ist und von dem aus die Replikation funktioniert. Auf diesem Server wird eine "continuous" replication mit arteigenschaften.ch eingestellt. Die lokale Version repliziert via Intranet (ja nach Bedürfnissen continuous oder auf Befehl) mit der ArtenDb auf diesem Server und diese wiederum mit derjenigen auf arteigenschaften.ch. Das wäre die beste Lösung
