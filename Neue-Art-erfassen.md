@@ -4,7 +4,7 @@ Für Einzelfälle eignet sich folgendes Vorgehen:
 
 1. Einen Editor öffnen (NICHT Word!)
 1. Eine der Vorlagen kopieren und gemäss den darin enthaltenen Tipps im Editor das Dokument bzw. den neuen Datensatz erstellen
-    * [Vorlage für Flora](https://gist.githubusercontent.com/barbalex/9829874/raw/4e775ecc247d412e7e98e686da2958c959a1831c/artendb_vorlage_neue_floraart)
+    * [Vorlage für Flora](https://gist.github.com/barbalex/9829874)
     * [Vorlage für Fauna](https://gist.githubusercontent.com/barbalex/9836162/raw/5747c7e392fd8a8d88fb8b72ff0bfc0afbd1bba1/artendb_vorlage_neue_faunaart)
     * Vorlage für Moose: pendent
     * Vorlage für Pilze: pendent
