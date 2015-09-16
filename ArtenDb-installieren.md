@@ -99,7 +99,7 @@ Datei speichern mit `ctrl+x` und einen passenden Namen vergeben, z.B. `redirect_
 
 ### 2.2.5 Monitoring einrichten
 
-Ziel: Der Admin wird sofort benachrichtigt, wenn arteigenschaften.ch nicht erreichbar sein sollte
+Ziel: Der Admin wird sofort benachrichtigt, wenn arteigenschaften.ch nicht erreichbar sein sollte.
 
 Momentan wird dazu [monitis.com](monitis.com) verwendet. Vorgehen:
 
