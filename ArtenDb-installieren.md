@@ -52,7 +52,7 @@ Firewall installieren und konfigurieren:
 * den SSH-Port freigeben
 * den Port 5984 freigeben, den CouchDB benutzt
 
-fail2ban installieren [(Anleitung)](https://www.digitalocean.com/community/tutorials/how-to-protect-ssh-with-fail2ban-on-ubuntu-12-04).
+fail2ban installieren [(Anleitung)](https://www.digitalocean.com/community/tutorials/how-to-protect-ssh-with-fail2ban-on-ubuntu-14-04).
 
 Ev. weitergehende Sicherheit gewährleisten, nach [dieser](https://www.digitalocean.com/community/tutorials/an-introduction-to-securing-your-linux-vps) Anleitung.
 
