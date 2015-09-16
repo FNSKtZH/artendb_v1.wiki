@@ -91,8 +91,11 @@ Datei speichern mit `ctrl+x` und einen passenden Namen vergeben, z.B. `redirect_
 
 * in futon "configuration" wählen
 * in section "httpd" "enable_cors" "true" setzen
-* zuunterst: "Add a new section" wählen
-* "section" = "cors", "option" = "origins", "value" = "*"
+* folgende neue Werte setzen (jeweils zuunterst: "Add a new section" wählen):
+  * "section" = "cors", "option" = "credentials", "value" = "true"
+  * "section" = "cors", "option" = "headers", "value" = "accept, authorization, content-type, origin, referer, x-csrf-token"
+  * "section" = "cors", "option" = "methods", "value" = "GET, PUT, POST, HEAD, DELETE"
+  * "section" = "cors", "option" = "origins", "value" = "*"
 
 ### 2.2.5 Monitoring einrichten
 
