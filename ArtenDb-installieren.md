@@ -99,17 +99,12 @@ Datei speichern mit `ctrl+x` und einen passenden Namen vergeben, z.B. `redirect_
 
 ### 2.2.5 Monitoring einrichten
 
-Ziele: 
-* Der Admin wird sofort benachrichtigt, wenn artbeobachtungen.ch nicht erreichbar sein sollte
-* Die von der Anwendung benötigten Ressourcen sind bekannt. Somit kann der optimale virtuelle Server gewählt werden. Wenn nötig kann seine Leistung kurzfristig erhöht werden
+Ziel: Der Admin wird sofort benachrichtigt, wenn arteigenschaften.ch nicht erreichbar sein sollte
 
 Momentan wird dazu [monitis.com](monitis.com) verwendet. Vorgehen:
 
 1. Auf [monitis.com](monitis.com) ein Konto eröffnen
 1. Im dashboard einen uptime monitor für http einrichten für http://arteigenschaften.ch
-1. Auf dem Webserver den agent downloaden. Z.b. `cd /root` > `wget http://dashboard.monitis.com/downloader/monitis-agent-linux-64bit.tar.gz` (das ist der agent für die bezahlte Version - bei der gratis-Version lautet die url "http://dashboard.monitor.us/downloader/monitorus-agent-linux-64bit.tar.gz")
-1. Den Agenten installieren und sicherstellen, dass er bei jedem reboot des Servers neu gestartet wird, nach [dieser Anleitung](http://www.monitis.com/support/server-device-monitoring/install-linux-agent/)
-1. In dashboard.monitis.com einen cpu-Monitor ergänzen
 
 # 3. ArtenDb installieren
 
