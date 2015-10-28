@@ -103,7 +103,7 @@ Ziel: Der Admin wird sofort benachrichtigt, wenn arteigenschaften.ch nicht errei
 
 Momentan wird dazu [monitis.com](monitis.com) verwendet. Vorgehen:
 
-1. Auf [monitis.com](monitis.com) ein Konto eröffnen
+1. Auf [monitis.com](http://monitis.com) ein Konto eröffnen
 1. Im dashboard einen uptime monitor für http einrichten für http://arteigenschaften.ch
 
 # 3. ArtenDb installieren
