@@ -101,7 +101,7 @@ Datei speichern mit `ctrl+x` und einen passenden Namen vergeben, z.B. `redirect_
 
 Ziel: Der Admin wird sofort benachrichtigt, wenn arteigenschaften.ch nicht erreichbar sein sollte.
 
-Momentan wird dazu [monitis.com](monitis.com) verwendet. Vorgehen:
+Momentan wird dazu [monitis.com](http://monitis.com) verwendet. Vorgehen:
 
 1. Auf [monitis.com](http://monitis.com) ein Konto eröffnen
 1. Im dashboard einen uptime monitor für http einrichten für http://arteigenschaften.ch
