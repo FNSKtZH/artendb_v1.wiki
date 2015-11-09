@@ -2,7 +2,7 @@ Vorläufig gibt es dafür noch keinen Import.
 
 Für Einzelfälle eignet sich folgendes Vorgehen:
 
-1. Einen Editor öffnen (NICHT Word!)
+1. Einen Editor öffnen (NICHT Word!). Zum Beispiel [diesen online editor](http://www.jsoneditoronline.org/)
 1. Eine der Vorlagen kopieren und gemäss den darin enthaltenen Tipps im Editor das Dokument bzw. den neuen Datensatz erstellen
     * Flora: [Kommentierte Vorlage](https://gist.github.com/barbalex/9829874), [Kopiervorlage](https://gist.github.com/barbalex/62582ac70815f9d49b1a)
     * Fauna: [Kommentierte Vorlage](https://gist.github.com/barbalex/9836162), [Kopiervorlage](https://gist.github.com/barbalex/743b98a04670a6314ff7)
