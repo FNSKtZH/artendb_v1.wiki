@@ -6,7 +6,7 @@ Für Einzelfälle eignet sich folgendes Vorgehen:
 1. Eine der Kopiervorlagen kopieren und gemäss den in der kommentierten Vorlage enthaltenen Tipps im Editor das Dokument bzw. den neuen Datensatz erstellen
     * Flora: [Kommentierte Vorlage](https://gist.github.com/barbalex/9829874), [Kopiervorlage](https://gist.github.com/barbalex/62582ac70815f9d49b1a)
     * Fauna: [Kommentierte Vorlage](https://gist.github.com/barbalex/9836162), [Kopiervorlage](https://gist.github.com/barbalex/743b98a04670a6314ff7)
-    * Vorlage für Moose: pendent
+    * Moose: [Kommentierte Vorlage](https://gist.github.com/barbalex/8057107b71dc3c2c8c9a0), [Kopiervorlage](https://gist.github.com/barbalex/0794e255041a6fedb8e7)
     * Vorlage für Pilze: pendent
 1. [Futon öffnen](http://46.101.183.102:5984/_utils)
 1. [artendb wählen](http://46.101.183.102:5984/_utils/database.html?artendb)
