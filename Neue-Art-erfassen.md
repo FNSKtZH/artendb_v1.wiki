@@ -6,7 +6,7 @@ Für Einzelfälle eignet sich folgendes Vorgehen:
 1. Eine der Kopiervorlagen kopieren und gemäss den in der kommentierten Vorlage enthaltenen Tipps im Editor das Dokument bzw. den neuen Datensatz erstellen
     * Flora: [Kommentierte Vorlage](https://gist.github.com/barbalex/9829874), [Kopiervorlage](https://gist.github.com/barbalex/62582ac70815f9d49b1a)
     * Fauna: [Kommentierte Vorlage](https://gist.github.com/barbalex/9836162), [Kopiervorlage](https://gist.github.com/barbalex/743b98a04670a6314ff7)
-    * Moose: [Kommentierte Vorlage](https://gist.github.com/barbalex/8057107b71dc3c2c8c9a0), [Kopiervorlage](https://gist.github.com/barbalex/0794e255041a6fedb8e7)
+    * Moose: [Kommentierte Vorlage](https://gist.github.com/barbalex/8057107b71dc3c2c8c9a), [Kopiervorlage](https://gist.github.com/barbalex/0794e255041a6fedb8e7)
     * Pilze: [Kommentierte Vorlage](https://gist.github.com/barbalex/47d94bc6ed761438562f), [Kopiervorlage](https://gist.github.com/barbalex/e5281826ef20867544e7)
     * Lebensräume: [Kommentierte Vorlage](https://gist.github.com/barbalex/360bff2c0386f7f9765c), [Kopiervorlage](https://gist.github.com/barbalex/ef3e6cea1669f28f2a75)
 1. [Futon öffnen](http://46.101.183.102:5984/_utils)
