@@ -6,7 +6,7 @@ Ausgegangen bin ich von drei Problemen:
 Die Implementation hat sich als sehr komplex und fehleranfällig erwiesen. Die Ursache liegt darin, dass die taxonomische Hierarchie, die im Strukturbaum dargestellt wird, bei der Bearbeitung eines Lebensraums oft auch angepasst werden muss. Mehr weiter unten.
 
 2. Exporte sind langsam
-Wenn man mit http://erfassen.ch exportieren will, kann das manchmal ganz schön lange dauern. Nicht immer. Aber manchmal viel zu lange
+Wenn man mit http://erfassen.ch exportieren will, kann das manchmal ganz schön lange dauern. Nicht immer. Aber manchmal viel zu lange.
 
 3. Gruppen laden ist langsam
 Mehr dazu weiter unten.
