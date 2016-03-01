@@ -83,10 +83,10 @@ Es gibt zwei weitere ähnlich gelagerte Probleme, die analog gelöst werden kön
 
 arteigenschaften.ch wird von fünf Begriffen geprägt:
 
-**Objekt**: Arten und Lebensräume
-**Eigenschaften- und Beziehungssammlungen**: Informationen, welche die Objekte unabhängig von taxonomischer Sichtweise beschreiben
-**Taxonomie**: System, um Objekte zu klassifizieren und aus dieser taxonomischen Sicht zu beschreiben
-**Gruppen**: Ein übersichtlicher Satz von Begriffen, der es dem Benutzer vereinfacht, in den Taxonomien und Objekten zu navigieren
+- **Objekt**: Arten und Lebensräume
+- **Eigenschaften- und Beziehungssammlungen**: Informationen, welche die Objekte unabhängig von taxonomischer Sichtweise beschreiben
+- **Taxonomie**: System, um Objekte zu klassifizieren und aus dieser taxonomischen Sicht zu beschreiben
+- **Gruppen**: Ein übersichtlicher Satz von Begriffen, der es dem Benutzer vereinfacht, in den Taxonomien und Objekten zu navigieren
 
 Ich glaube, mit der vorgeschlagenen Strukturänderung hat nun jeder dieser Begriffe in der Datenstruktur die "richtige" Darstellung und Rolle erhalten.
 
