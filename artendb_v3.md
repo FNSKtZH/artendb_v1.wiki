@@ -67,11 +67,13 @@ Dieser Import ist nun aber recht einfach zu realisieren. Und er wäre früher od
 
 Es gibt zwei weitere ähnlich gelagerte Probleme, die auf ähnliche Art gelöst werden können:
 
-1. Gruppen (Fauna, Flora etc.):
+1. **Gruppen** (Fauna, Flora etc.):
+    
     Neu soll es ein eigenes Dokument geben, welches die Gruppen auflistet und für jede Gruppe die Taxonomien, welche Objekte dieser Gruppe beschreiben (Typ: Gruppen).
     Das ermöglicht die bisherige Darstellung der Arten nach Gruppen. Aber auch, künftig potentiell gruppenübergreifende Taxonomien darzustellen (das ist theoretisch denkbar wird aber ev. nie praktische Bedeutung erlangen).
 
-2. Suchbegriffe, um Objekte zu finden
+2. **Suchbegriffe**, um Objekte zu finden:
+    
     Die Namen der Knoten im Strukturbaum sind wohl die idealen Begriffe, nach denen gesucht werden können soll. Sie können sehr einfach aus den neuen Dokumenten extrahiert werden. Falls sich hier herausstellen sollte, dass das Benutzer-seitig immer noch stark bremst, könnte ich dafür immer noch auf dem Server einen Index erstellen. Jedenfalls ist das heute neben dem Aufbau der taxonomischen Hierarchie der zweite Faktor, der das Laden von Gruppen stark bremst.
 
 #Zusammenfassung und Wertung
