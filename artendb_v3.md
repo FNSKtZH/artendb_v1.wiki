@@ -75,9 +75,9 @@ Es gibt zwei weitere ähnlich gelagerte Probleme, die analog gelöst werden kön
 
 2. **Suchbegriffe**, um Objekte zu finden:
     
-    Die Namen der Knoten im Strukturbaum sind wohl die idealen Begriffe, nach denen gesucht werden können soll. Sie können sehr einfach aus den neuen Dokumenten extrahiert werden.
+    Die Namen der Knoten im Strukturbaum sind wohl die idealen Suchbegriffe. Sie können sehr einfach aus den neuen Dokumenten extrahiert werden.
 
-    Falls sich hier herausstellen sollte, dass das Benutzer-seitig immer noch stark bremst, könnte ich dafür immer noch auf dem Server einen Index erstellen. Jedenfalls ist das heute neben dem Aufbau der taxonomischen Hierarchie der zweite Faktor, der das Laden von Gruppen stark bremst.
+    Falls sich hier herausstellen sollte, dass das Benutzerseitig immer noch stark bremst, könnte ich dafür immer noch auf dem Server einen Index erstellen. Jedenfalls ist das heute neben dem Aufbau der taxonomischen Hierarchie der zweite Faktor, der das Laden von Gruppen stark bremst.
 
 #Zusammenfassung und Wertung
 
