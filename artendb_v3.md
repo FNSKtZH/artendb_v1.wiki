@@ -65,7 +65,7 @@ Dieser Import ist nun aber recht einfach zu realisieren. Und er wäre früher od
 
 # Gruppen und Suchbegriffe besser lösen
 
-Es gibt zwei weitere ähnlich gelagerte Probleme, die auf ähnliche Art gelöst werden können:
+Es gibt zwei weitere ähnlich gelagerte Probleme, die analog gelöst werden können:
 
 1. **Gruppen** (Fauna, Flora etc.):
     
