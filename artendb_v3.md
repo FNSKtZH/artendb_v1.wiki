@@ -48,9 +48,10 @@ In arteigenschaften 1.0 war Punkt 2 kein Problem, weil dafür auf dem Server vor
 
 #Die Lösung: Taxonomien aufwerten
 
-Taxonomien werden neu als eigene Dokumente gespeichert (Typ: Taxonomie). 
+Taxonomien werden neu als eigene Dokumente gespeichert (Typ: **Taxonomie**). 
 
-Als "children" dieser Objekte gibt es Taxonomie-Hierarchie-Objekte (Typ: Taxonomie-Hierarchie):
+Als "children" dieser Objekte gibt es Taxonomie-Hierarchie-Objekte (Typ: **Taxonomie-Hierarchie**):
+
 - Sie beschreiben die Hierarchiestufen der Taxonomie, z.B. "Coleoptera" oder "2: Vegetation der Ufer und der Feuchtgebiete"
 - Sie können weitere "children" auflisten, z.B. für "Coleoptera" wären es die id's der Taxonomie-Hierarchie-Objekte "Aderidae", "Aegialiidae" etc.
 - Sie können direkt auf ein Objekt verweisen, z.B. bei "2: Vegetation der Ufer und der Feuchtgebiete"
