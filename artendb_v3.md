@@ -1,4 +1,4 @@
-# Ausgangslage
+## Ausgangslage
 
 Ausgegangen bin ich von drei Problemen:
 
@@ -15,7 +15,7 @@ Das zweite Problem lässt sich relativ einfach lösen: Mit Indizes. Bloss könne
 
 Das erste Problem ist grundlegend. Nachfolgend mein Versuch, es und die Lösung zu erklären. Das wird ein langes und kompliziertes mail. Ich komme gerne in die FNS, um es mit dir zu besprechen.
 
-# Taxonomien besser lösen
+## Taxonomien besser lösen
 
 Wir haben in arteigenschaften v2 (= http://erfassen.ch) die Taxonomien angepasst. Das war eine gute Sache: Ein Objekt kann jetzt zu n Taxonomien gehören. Es ging aber nicht weit genug.
 
@@ -46,7 +46,7 @@ Diese Vorgänge sind
 
 In arteigenschaften 1.0 war Punkt 2 kein Problem, weil dafür auf dem Server vorhandene Indizes benutzt werden (deren Aufbau allerdings zu periodischen Nicht-Verfügbarkeiten des Servers führen können). Punkt 1 war aber genau so problematisch und hat auch bewirkt, dass Lebensräume bearbeiten nur selten richtig funktionierte.
 
-#Die Lösung: Taxonomien aufwerten
+## Die Lösung: Taxonomien aufwerten
 
 Taxonomien werden neu als eigene Dokumente gespeichert (Typ: **Taxonomie**). 
 
@@ -63,7 +63,7 @@ Damit Objekte mit dieser neuen Struktur importiert werden können, muss es neu a
 
 Dieser Import ist nun aber recht einfach zu realisieren. Und er wäre früher oder später eh nötig geworden - dafür haben wir ja die Struktur der Taxonomien zuletzt angepasst.
 
-# Gruppen und Suchbegriffe besser lösen
+## Gruppen und Suchbegriffe besser lösen
 
 Es gibt zwei weitere ähnlich gelagerte Probleme, die analog gelöst werden können:
 
@@ -79,7 +79,7 @@ Es gibt zwei weitere ähnlich gelagerte Probleme, die analog gelöst werden kön
 
     Falls sich hier herausstellen sollte, dass das Benutzerseitig immer noch stark bremst, könnte ich dafür immer noch auf dem Server einen Index erstellen. Jedenfalls ist das heute neben dem Aufbau der taxonomischen Hierarchie der zweite Faktor, der das Laden von Gruppen stark bremst.
 
-#Zusammenfassung und Wertung
+## Zusammenfassung und Wertung
 
 arteigenschaften.ch wird von fünf Begriffen geprägt:
 
