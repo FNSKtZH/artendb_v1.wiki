@@ -74,11 +74,14 @@ Es gibt zwei weitere ähnlich gelagerte Probleme, die auf ähnliche Art gelöst 
 
 2. **Suchbegriffe**, um Objekte zu finden:
     
-    Die Namen der Knoten im Strukturbaum sind wohl die idealen Begriffe, nach denen gesucht werden können soll. Sie können sehr einfach aus den neuen Dokumenten extrahiert werden. Falls sich hier herausstellen sollte, dass das Benutzer-seitig immer noch stark bremst, könnte ich dafür immer noch auf dem Server einen Index erstellen. Jedenfalls ist das heute neben dem Aufbau der taxonomischen Hierarchie der zweite Faktor, der das Laden von Gruppen stark bremst.
+    Die Namen der Knoten im Strukturbaum sind wohl die idealen Begriffe, nach denen gesucht werden können soll. Sie können sehr einfach aus den neuen Dokumenten extrahiert werden.
+
+    Falls sich hier herausstellen sollte, dass das Benutzer-seitig immer noch stark bremst, könnte ich dafür immer noch auf dem Server einen Index erstellen. Jedenfalls ist das heute neben dem Aufbau der taxonomischen Hierarchie der zweite Faktor, der das Laden von Gruppen stark bremst.
 
 #Zusammenfassung und Wertung
 
 arteigenschaften.ch wird von fünf Begriffen geprägt:
+
 **Objekt**: Arten und Lebensräume
 **Eigenschaften- und Beziehungssammlungen**: Informationen, welche die Objekte unabhängig von taxonomischer Sichtweise beschreiben
 **Taxonomie**: System, um Objekte zu klassifizieren und aus dieser taxonomischen Sicht zu beschreiben
@@ -87,4 +90,5 @@ arteigenschaften.ch wird von fünf Begriffen geprägt:
 Ich glaube, mit der vorgeschlagenen Strukturänderung hat nun jeder dieser Begriffe in der Datenstruktur die "richtige" Darstellung und Rolle erhalten.
 
 Was konzeptionell stimmt ist meist auch am einfachsten umzusetzen.
+
 Womit sich die Schlange in den Schwanz beisst: Denn darum bin ich endlich darauf gekommen.
