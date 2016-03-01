@@ -59,7 +59,7 @@ Als "children" dieser Objekte gibt es Taxonomie-Hierarchie-Objekte (Typ: **Taxon
 
 Wieso zwei neue Dokumenttypen? Man könnte auch die gesamte Hierarchie einer Taxonomie in einem einzigen Dokument beschreiben. Das wäre zwar einfacher. Es würde aber verhindern, dass mehrere Personen gleichzeitig dieselbe Taxonomie bearbeiten könnten.
 
-Damit Objekte mit dieser neuen Struktur importiert werden können, muss es neu auch die Möglichkeit geben, **Taxonomien **zu **importieren **bzw. die Hierarchie-Objekte einer bestehenden Taxonomie zu ergänzen. Sonst könnten die Objekte zwar importiert werden, würden aber in keinem Taxonomie-Baum angezeigt (man könnte die Suche so bauen, dass diese Objekte auf diesem Weg angezeigt werden können).
+Damit Objekte mit dieser neuen Struktur importiert werden können, muss es neu auch die Möglichkeit geben, **Taxonomien** zu **importieren** bzw. die Hierarchie-Objekte einer bestehenden Taxonomie zu ergänzen. Sonst könnten die Objekte zwar importiert werden, würden aber in keinem Taxonomie-Baum angezeigt (man könnte die Suche so bauen, dass diese Objekte auf diesem Weg angezeigt werden können).
 
 Dieser Import ist nun aber recht einfach zu realisieren. Und er wäre früher oder später eh nötig geworden - dafür haben wir ja die Struktur der Taxonomien zuletzt angepasst.
 
