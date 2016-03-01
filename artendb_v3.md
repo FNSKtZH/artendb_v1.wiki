@@ -81,6 +81,8 @@ Es gibt zwei weitere ähnlich gelagerte Probleme, die analog gelöst werden kön
 
 ## Zusammenfassung und Wertung
 
+Neue Struktur:
+![](http://barbalex.ch/downloads/strukturArteigenschaften.png)
 arteigenschaften.ch wird von fünf Begriffen geprägt:
 
 - **Objekt**: Arten und Lebensräume
