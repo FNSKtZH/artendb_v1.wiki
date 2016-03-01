@@ -70,7 +70,8 @@ Es gibt zwei weitere ähnlich gelagerte Probleme, die analog gelöst werden kön
 1. **Gruppen** (Fauna, Flora etc.):
     
     Neu soll es ein eigenes Dokument geben, welches die Gruppen auflistet und für jede Gruppe die Taxonomien, welche Objekte dieser Gruppe beschreiben (Typ: Gruppen).
-    Das ermöglicht die bisherige Darstellung der Arten nach Gruppen. Aber auch, künftig potentiell gruppenübergreifende Taxonomien darzustellen (das ist theoretisch denkbar wird aber ev. nie praktische Bedeutung erlangen).
+    - Das ermöglicht die bisherige Darstellung der Arten nach Gruppen.
+    - Aber auch, künftig potentiell gruppenübergreifende Taxonomien darzustellen (das ist theoretisch denkbar wird aber ev. nie praktische Bedeutung erlangen).
 
 2. **Suchbegriffe**, um Objekte zu finden:
     
