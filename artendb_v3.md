@@ -9,6 +9,7 @@ Die Implementation hat sich als sehr komplex und fehleranfällig erwiesen. Die U
 Wenn man mit http://erfassen.ch exportieren will, kann das manchmal ganz schön lange dauern. Nicht immer. Aber manchmal viel zu lange.
 
 3. Gruppen laden ist langsam.
+
     Mehr dazu weiter unten.
 
 Das zweite Problem lässt sich relativ einfach lösen: Mit Indizes. Bloss können spezifische Indizes mit dem aktuellen Stand der verwendeten Technologie nicht effizient lokal (d.h. im Browser) aufgebaut werden (vielleicht geht das in Zukunft). Also werde ich einfach wie in der bisherigen Anwendung die gewählten Kriterien dem Server übermitteln, der dann den Export erzeugt.
