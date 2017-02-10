@@ -68,27 +68,6 @@ Ev. weitergehende Sicherheit gewährleisten, nach [dieser](https://www.digitaloc
 
 **Port 80 an Port 5984 weiterleiten**
 
-Die Couchapp ist auf Port 5984 erreichbar, arteigenschaften.ch auf Port 80. Anfragen treffen daher in Port 80 ein und müssen auf den Port 5984 weitergeleitet werden. Manuel geht das so:
-
-```sudo iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to-ports 5984```
-
-Damit die Weiterleitung nach jedem reboot des Servers funktioniert, muss mit` cd /etc/init` und `sudo nano` eine neue Datei angelegt werden, mit folgendem Inhalt:
-
-```
-# leitet port 80 an port 5984 weiter
-# nötig für die couchapp
-
-start on startup
-
-script
-        iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to-ports 5984
-end script
-```
-
-Datei speichern mit `ctrl+x` und einen passenden Namen vergeben, z.B. `redirect_80_5984.conf`.
-
-Bessere Alternative, die auch auf Ubuntu 16 funktioniert:
-
 ```sudo apt-get install iptables-persistent```
 
 follow the prompts. When it asks to save the current rules, hit "Yes" at both prompts.
