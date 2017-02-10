@@ -68,6 +68,10 @@ Ev. weitergehende Sicherheit gewährleisten, nach [dieser](https://www.digitaloc
 
 **Port 80 an Port 5984 weiterleiten**
 
+```iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to-ports 5984```
+
+Damit das bei jedem Systemstart läuft:
+
 ```sudo apt-get install iptables-persistent```
 
 follow the prompts. When it asks to save the current rules, hit "Yes" at both prompts.
