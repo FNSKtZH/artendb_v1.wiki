@@ -74,8 +74,7 @@ Damit das bei jedem Systemstart läuft:
 
 ```sudo apt-get install iptables-persistent```
 
-follow the prompts. When it asks to save the current rules, hit "Yes" at both prompts.
-Now, on reboots, your iptables rules will be restored.
+immer schön ja sagen.
 
 ### 2.2.4 Cross-Domain-Zugriff von Sites ermöglichen, welche Daten beziehen wollen
 
