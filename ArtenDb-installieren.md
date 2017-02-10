@@ -87,6 +87,13 @@ end script
 
 Datei speichern mit `ctrl+x` und einen passenden Namen vergeben, z.B. `redirect_80_5984.conf`.
 
+Bessere Alternative, die auch auf Ubuntu 16 funktioniert:
+
+```sudo apt-get install iptables-persistent```
+
+follow the prompts. When it asks to save the current rules, hit "Yes" at both prompts.
+Now, on reboots, your iptables rules will be restored.
+
 ### 2.2.4 Cross-Domain-Zugriff von Sites ermöglichen, welche Daten beziehen wollen
 
 * in futon "configuration" wählen
